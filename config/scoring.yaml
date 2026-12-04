@@ -1,0 +1,48 @@
+weights:
+  sicredi: 40              # +40 por qualquer menção ao Sicredi
+  cooperativa: 25          # +25 por mencionar cooperativa concorrente (Sicoob, Cresol…)
+  comunicacao: 15          # +15 por editoria de comunicação/marketing
+  recencia: 15             # 0–15 proporcional à idade (máximo se < 2h, zero se > 48h)
+
+state_weights:
+  MT: 30   # Mato Grosso — prioridade máxima
+  PA: 20
+  RO: 20
+  AC: 20
+  AM: 20
+  AP: 20
+  RR: 20
+  GO: 10   # Goiás — peso menor
+
+category_bonus:
+  mercado_financeiro: 5
+  cooperativismo: 10
+  comunicacao_marketing: 5
+  trends_comportamento: 3
+  territorio_centro_norte: 8
+
+penalties:
+  - keyword: "assassinato"
+    value: -30
+  - keyword: "homicídio"
+    value: -25
+  - keyword: "feminicídio"
+    value: -25
+  - keyword: "estupro"
+    value: -35
+  - keyword: "latrocínio"
+    value: -25
+  - keyword: "eleição"
+    value: -10
+  - keyword: "candidato a governador"
+    value: -10
+  - keyword: "BBB"
+    value: -20
+  - keyword: "Big Brother"
+    value: -20
+  - keyword: "celebridade"
+    value: -15
+  - keyword: "fofoca"
+    value: -20
+  - keyword: "horóscopo"
+    value: -30

@@ -1,0 +1,113 @@
+feeds:
+  # ── Cooperativismo ───────────────────────────────────────────────────────────
+  - name: "Google News: Sicredi"
+    url: "https://news.google.com/rss/search?q=Sicredi&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  - name: "Google News: Sicoob"
+    url: "https://news.google.com/rss/search?q=Sicoob&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  - name: "Google News: Cresol cooperativa"
+    url: "https://news.google.com/rss/search?q=Cresol+cooperativa&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  - name: "Google News: cooperativa de crédito"
+    url: "https://news.google.com/rss/search?q=%22cooperativa+de+cr%C3%A9dito%22&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  - name: "Google News: OCB cooperativismo"
+    url: "https://news.google.com/rss/search?q=OCB+cooperativismo+OR+%22sistema+OCB%22&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  - name: "Google News: Sicredi Centro Norte"
+    url: "https://news.google.com/rss/search?q=%22Sicredi+Centro+Norte%22&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  # ── Mercado financeiro ────────────────────────────────────────────────────────
+  - name: "Google News: Banco Central Pix Selic"
+    url: "https://news.google.com/rss/search?q=%22Banco+Central%22+Pix+OR+Selic+OR+cr%C3%A9dito&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  - name: "Google News: Open Finance fintechs"
+    url: "https://news.google.com/rss/search?q=%22Open+Finance%22+OR+fintech+OR+%22banco+digital%22&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  - name: "Google News: Nubank Inter C6"
+    url: "https://news.google.com/rss/search?q=Nubank+OR+%22Banco+Inter%22+OR+%22C6+Bank%22&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  - name: "Google News: Febraban inadimplência crédito"
+    url: "https://news.google.com/rss/search?q=Febraban+OR+inadimpl%C3%AAncia+OR+%22cr%C3%A9dito+banc%C3%A1rio%22&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  - name: "Google News: Banco da Amazônia Basa"
+    url: "https://news.google.com/rss/search?q=%22Banco+da+Amaz%C3%B4nia%22+OR+Basa+cr%C3%A9dito&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  - name: "Google News: bancos resultados lucro"
+    url: "https://news.google.com/rss/search?q=Itau+OR+Bradesco+OR+Santander+OR+%22Banco+do+Brasil%22+OR+%22Caixa+Econ%C3%B4mica%22+resultado+lucro&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  # ── Comunicação e marketing ───────────────────────────────────────────────────
+  - name: "Google News: campanha banco publicidade"
+    url: "https://news.google.com/rss/search?q=campanha+banco+publicidade+OR+propaganda+financeiro&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  - name: "Google News: marketing financeiro patrocínio"
+    url: "https://news.google.com/rss/search?q=patrocínio+banco+OR+embaixador+banco+OR+%22marketing+financeiro%22&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  - name: "Google News: Cannes Propmark publicidade prêmios"
+    url: "https://news.google.com/rss/search?q=Cannes+Lions+OR+Propmark+OR+%22Meio+%26+Mensagem%22+publicidade&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  - name: "Google News: rebrand identidade visual banco"
+    url: "https://news.google.com/rss/search?q=rebrand+banco+OR+%22identidade+visual%22+banco+OR+reposicionamento+marca+banco&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  # ── Trends e comportamento ────────────────────────────────────────────────────
+  - name: "Google News: educação financeira"
+    url: "https://news.google.com/rss/search?q=%22educa%C3%A7%C3%A3o+financeira%22+OR+%22gera%C3%A7%C3%A3o+z+dinheiro%22&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  - name: "Google News: IA e bancos finanças"
+    url: "https://news.google.com/rss/search?q=%22intelig%C3%AAncia+artificial%22+banco+OR+fintech+OR+financeiro&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  - name: "Google News: comportamento consumidor financeiro"
+    url: "https://news.google.com/rss/search?q=comportamento+consumidor+financeiro+OR+tendência+banco+OR+creator+finança&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  # ── Território: Mato Grosso (prioridade máxima) ───────────────────────────────
+  - name: "Google News: Sicredi Mato Grosso"
+    url: "https://news.google.com/rss/search?q=Sicredi+%22Mato+Grosso%22&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  - name: "Google News: agronegócio Mato Grosso"
+    url: "https://news.google.com/rss/search?q=agroneg%C3%B3cio+%22Mato+Grosso%22+soja+OR+milho+OR+algod%C3%A3o&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  - name: "Google News: safra MT Imea Aprosoja"
+    url: "https://news.google.com/rss/search?q=safra+%22Mato+Grosso%22+OR+Imea+OR+Aprosoja+OR+%22BR-163%22&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  - name: "Google News: economia Cuiabá Sinop Rondonópolis"
+    url: "https://news.google.com/rss/search?q=economia+Cuiab%C3%A1+OR+Sinop+OR+Rondon%C3%B3polis+OR+Sorriso+OR+%22Lucas+do+Rio+Verde%22&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  - name: "Google News: cultura festas Mato Grosso"
+    url: "https://news.google.com/rss/search?q=cultura+Cuiab%C3%A1+OR+festa+%22Mato+Grosso%22+OR+rodeio+%22Mato+Grosso%22+OR+sertanejo&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  - name: "Google News: pecuária MT boi gordo"
+    url: "https://news.google.com/rss/search?q=pecu%C3%A1ria+%22Mato+Grosso%22+OR+%22boi+gordo%22+%22Mato+Grosso%22&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  # ── Território: Pará ──────────────────────────────────────────────────────────
+  - name: "Google News: economia Pará Belém"
+    url: "https://news.google.com/rss/search?q=economia+Par%C3%A1+OR+Bel%C3%A9m+OR+Santar%C3%A9m+OR+Marab%C3%A1&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  - name: "Google News: Círio de Nazaré Festival de Parintins"
+    url: "https://news.google.com/rss/search?q=%22C%C3%ADrio+de+Nazar%C3%A9%22+OR+%22Festival+de+Parintins%22&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  - name: "Google News: agro Pará soja"
+    url: "https://news.google.com/rss/search?q=agroneg%C3%B3cio+Par%C3%A1+OR+soja+Par%C3%A1+OR+pecuaria+Para+OR+porto+Santar%C3%A9m&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  - name: "Google News: Sicredi Pará"
+    url: "https://news.google.com/rss/search?q=Sicredi+Par%C3%A1+OR+cooperativa+Bel%C3%A9m+Par%C3%A1&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  # ── Território: Rondônia ──────────────────────────────────────────────────────
+  - name: "Google News: Rondônia economia Porto Velho"
+    url: "https://news.google.com/rss/search?q=Rond%C3%B4nia+economia+OR+%22Porto+Velho%22+OR+%22Ji-Paran%C3%A1%22+OR+Ariquemes&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  # ── Território: Acre ──────────────────────────────────────────────────────────
+  - name: "Google News: Acre economia Rio Branco"
+    url: "https://news.google.com/rss/search?q=Acre+economia+OR+%22Rio+Branco%22+economia+OR+Acre+agro&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  # ── Território: Amazonas ──────────────────────────────────────────────────────
+  - name: "Google News: Amazonas Manaus Zona Franca"
+    url: "https://news.google.com/rss/search?q=Amazonas+economia+OR+Manaus+OR+%22Zona+Franca%22+OR+Parintins&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  # ── Território: Amapá e Roraima ───────────────────────────────────────────────
+  - name: "Google News: Amapá Roraima economia"
+    url: "https://news.google.com/rss/search?q=Amap%C3%A1+economia+OR+Roraima+economia+OR+Macap%C3%A1+OR+%22Boa+Vista%22+economia&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  # ── Território: Goiás (peso menor) ───────────────────────────────────────────
+  - name: "Google News: Goiás agro cooperativa"
+    url: "https://news.google.com/rss/search?q=cooperativa+Goi%C3%A1s+OR+agroneg%C3%B3cio+Goi%C3%A1s+OR+%22Rio+Verde%22+Goi%C3%A1s&hl=pt-BR&gl=BR&ceid=BR:pt-419"
