@@ -28,11 +28,14 @@ WINDOW_HOURS = 48
 
 # Centrais Sicredi de outras regiões — descarta se mencionadas sem estado da área
 OTHER_SICREDI_CENTRALS = [
+    # Centrais do Sul/Sudeste — fora da área Centro Norte
     "sicredi sul", "sicredi pioneira", "sicredi sudeste", "sicredi noroeste",
-    "sicredi integração", "sicredi integracao", "sicredi vale",
-    "sicredi ouro verde", "sicredi conexão", "sicredi conexao",
+    "sicredi vale", "sicredi conexão", "sicredi conexao",
     "sicredi serrana", "sicredi região dos pinhais", "sicredi regiao dos pinhais",
     "sicredi centro-sul", "sicredi centro sul",
+    # NÃO incluir: Sicredi Integração MT/AP/PA, Sicredi Ouro Verde MT/PA,
+    # Sicredi Sudoeste Araxinguá MT/PA, Sicredi Celeiro Centro Norte MT/RR,
+    # Sicredi Grandes Rios e Biomas MT/PA/AM, Sicredi Univales MT/RO
 ]
 
 CENTRO_NORTE_STATES = {"MT", "PA", "RO", "AC", "AM", "AP", "RR", "GO"}
@@ -108,6 +111,11 @@ CATEGORY_KEYWORDS: dict[str, list[str]] = {
         "sistema ocb", "woccu", "dia c", "cooperativismo",
         "cooperativa financeira", "cooperado", "assembleia geral",
         "dia internacional do cooperativismo", "copersucar",
+        # Cooperativas da Central Sicredi Centro Norte
+        "sicredi ouro verde", "sicredi integração", "sicredi integracao",
+        "sicredi sudoeste araxinguá", "sicredi sudoeste araxingua",
+        "sicredi celeiro centro norte", "sicredi grandes rios e biomas",
+        "sicredi univales",
     ],
     "comunicacao_marketing": [
         "campanha", "publicidade", "propaganda", "marketing",
