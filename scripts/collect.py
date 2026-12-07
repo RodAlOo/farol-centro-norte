@@ -26,6 +26,17 @@ DATA.mkdir(exist_ok=True)
 
 WINDOW_HOURS = 48
 
+# Centrais Sicredi de outras regiões — descarta se mencionadas sem estado da área
+OTHER_SICREDI_CENTRALS = [
+    "sicredi sul", "sicredi pioneira", "sicredi sudeste", "sicredi noroeste",
+    "sicredi integração", "sicredi integracao", "sicredi vale",
+    "sicredi ouro verde", "sicredi conexão", "sicredi conexao",
+    "sicredi serrana", "sicredi região dos pinhais", "sicredi regiao dos pinhais",
+    "sicredi centro-sul", "sicredi centro sul",
+]
+
+CENTRO_NORTE_STATES = {"MT", "PA", "RO", "AC", "AM", "AP", "RR", "GO"}
+
 # ── Mapeamento de estados ────────────────────────────────────────────────────
 STATES_MAP: dict[str, list[str]] = {
     "MT": [
@@ -167,9 +178,22 @@ def detect_states(text: str) -> set[str]:
     return found
 
 
-def should_discard(states: set[str]) -> bool:
-    """Descarta se o único estado identificado for Tocantins."""
-    return bool(states) and states <= {"TO"}
+def mentions_other_central(text: str) -> bool:
+    norm = normalize_text(text)
+    return any(normalize_text(c) in norm for c in OTHER_SICREDI_CENTRALS)
+
+
+def should_discard(states: set[str], text: str = "") -> bool:
+    """Descarta notícias fora da área:
+    - único estado identificado é Tocantins
+    - menciona central Sicredi de outra região sem citar nenhum estado da área
+    """
+    if bool(states) and states <= {"TO"}:
+        return True
+    if text and mentions_other_central(text):
+        if not (states & CENTRO_NORTE_STATES):
+            return True
+    return False
 
 
 def classify_categories(text: str) -> list[str]:
@@ -278,7 +302,7 @@ def fetch_feed(feed_cfg: dict) -> tuple[list[dict], str | None]:
             full_text = title + " " + summary
             states = detect_states(full_text)
 
-            if should_discard(states):
+            if should_discard(states, full_text):
                 continue
 
             categories = classify_categories(full_text)

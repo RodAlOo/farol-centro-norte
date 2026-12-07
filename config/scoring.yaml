@@ -22,6 +22,27 @@ category_bonus:
   territorio_centro_norte: 8
 
 penalties:
+  # Outras centrais do Sicredi — fora da área Centro Norte
+  - keyword: "Sicredi Sul"
+    value: -60
+  - keyword: "Sicredi Pioneira"
+    value: -60
+  - keyword: "Sicredi Sudeste"
+    value: -60
+  - keyword: "Sicredi Noroeste"
+    value: -60
+  - keyword: "Sicredi Integração"
+    value: -60
+  - keyword: "Sicredi Vale"
+    value: -60
+  - keyword: "Sicredi Ouro Verde"
+    value: -60
+  - keyword: "Sicredi Conexão"
+    value: -60
+  - keyword: "Sicredi Serrana"
+    value: -60
+  - keyword: "Sicredi Região dos Pinhais"
+    value: -60
   - keyword: "assassinato"
     value: -30
   - keyword: "homicídio"

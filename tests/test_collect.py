@@ -8,6 +8,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent / "scripts"))
 from collect import (
     detect_states,
     should_discard,
+    mentions_other_central,
     classify_categories,
     title_similarity,
     normalize_url,
@@ -79,6 +80,30 @@ class TestShouldDiscard:
 
     def test_mantem_pa_ro(self):
         assert should_discard({"PA", "RO"}) is False
+
+    def test_descarta_sicredi_sul_sem_estado_area(self):
+        text = "Sicredi Sul lança novo produto de crédito em Porto Alegre"
+        states = detect_states(text)  # RS não está no mapa → set vazio
+        assert should_discard(states, text) is True
+
+    def test_mantem_sicredi_sul_com_estado_area(self):
+        text = "Sicredi Sul e Sicredi Centro Norte firmam parceria em Cuiabá"
+        states = detect_states(text)
+        assert should_discard(states, text) is False
+
+
+class TestMentionsOtherCentral:
+    def test_detecta_sicredi_sul(self):
+        assert mentions_other_central("Sicredi Sul abre agências no RS") is True
+
+    def test_detecta_sicredi_pioneira(self):
+        assert mentions_other_central("Sicredi Pioneira registra crescimento") is True
+
+    def test_nao_detecta_sicredi_generico(self):
+        assert mentions_other_central("Sicredi lança produto em Cuiabá") is False
+
+    def test_nao_detecta_sicoob(self):
+        assert mentions_other_central("Sicoob expande no Norte") is False
 
 
 # ── title_similarity ──────────────────────────────────────────────────────────
