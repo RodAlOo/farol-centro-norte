@@ -18,6 +18,24 @@ feeds:
   - name: "Google News: Sicredi Centro Norte"
     url: "https://news.google.com/rss/search?q=%22Sicredi+Centro+Norte%22&hl=pt-BR&gl=BR&ceid=BR:pt-419"
 
+  - name: "Google News: Sicredi Univales"
+    url: "https://news.google.com/rss/search?q=%22Sicredi+Univales%22&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  - name: "Google News: Sicredi Integração MT AP PA"
+    url: "https://news.google.com/rss/search?q=%22Sicredi+Integra%C3%A7%C3%A3o%22+MT+OR+AP+OR+PA&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  - name: "Google News: Sicredi Grandes Rios e Biomas"
+    url: "https://news.google.com/rss/search?q=%22Sicredi+Grandes+Rios%22+OR+%22Grandes+Rios+e+Biomas%22&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  - name: "Google News: Sicredi Sudoeste Araxinguá"
+    url: "https://news.google.com/rss/search?q=%22Sicredi+Sudoeste%22+OR+%22Araxingu%C3%A1%22+cooperativa&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  - name: "Google News: Sicredi Ouro Verde MT PA"
+    url: "https://news.google.com/rss/search?q=%22Sicredi+Ouro+Verde%22&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+  - name: "Google News: Sicredi Celeiro Centro Norte"
+    url: "https://news.google.com/rss/search?q=%22Sicredi+Celeiro%22+OR+%22Celeiro+Centro+Norte%22&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
   # ── Mercado financeiro ────────────────────────────────────────────────────────
   - name: "Google News: Banco Central Pix Selic"
     url: "https://news.google.com/rss/search?q=%22Banco+Central%22+Pix+OR+Selic+OR+cr%C3%A9dito&hl=pt-BR&gl=BR&ceid=BR:pt-419"
