@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-26T16:45:44.769461+00:00",
-  "total": 110,
+  "updated_at": "2026-12-27T17:15:44.079772+00:00",
+  "total": 68,
   "items": [
     {
-      "id": "b145b55ac425",
-      "title": "Sicredi Confiança distribui R$ 4,8 milhões em juros ao capital social para associados - Rádio Alto Uruguai",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYjV3UmJaVG11WWZzZ09WdUkzLWxMOXcxMDllcW9UVjMtOGgwX1hnbFR4cHlOSGJ1a282dzM5YTN4VE1za0xkNjIwQ2RkWVNFZG9yY054TDF2ZlIxaG9UWUtteHVEVEVNaVJ1NktzbFhuZHQzTmw4VEUtbzU1UkdtUVppdHZkMEFPcXdsaS1EcS1pU1AzS2tfM0lPY25SZ1YwU2tMbFNuNDdyTDduV3A0VzM3SUhvdG8?oc=5",
-      "source": "\"Sicredi\" - Google Notícias",
-      "feed_name": "Google News: Sicredi",
-      "description": "Sicredi Confiança distribui R$ 4,8 milhões em juros ao capital social para associados &nbsp;&nbsp; Rádio Alto Uruguai",
-      "pub_date": "2026-12-24T19:00:00+00:00",
+      "id": "5f5053c16a49",
+      "title": "Retrospectiva: Procon de Sinop ultrapassa 12 mil atendimentos em 2026 e resolve 80% das audiências por acordo - paranatinga news",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQV1pwYlRfVlFXTm50Y09rbDJrckNsNTlKUjliT0dvUkJIXzJvZE94TlhHbVUtMlhac3FXMHVsaDh4ODhIRzZuMUZCU1BuTmdYMHotZ2J6bVVuV0RQTVRKUHlpM3lVNXh2TWVQUTBiT1UzeXVQUTFqVWI1YUR3OE9RNkJwSzVLVmtGdk1tV0l4dGt3TmN5N1JNSEhuUEtGZzdFTEJzOThkLU50eGlIbmNRZzJHcTc0d2ZTWGRTb1NRWlNxTUpTSWdqT2FEYXJHYmlCUjIydVpab3lJNDYxWm1uZ1dySU5uZw?oc=5",
+      "source": "\"economia Cuiabá OR Sinop OR Rondonópolis OR Sorriso OR \"Lucas do Rio Verde\"\" - Google Notícias",
+      "feed_name": "Google News: economia Cuiabá Sinop Rondonópolis",
+      "description": "Retrospectiva: Procon de Sinop ultrapassa 12 mil atendimentos em 2026 e resolve 80% das audiências por acordo &nbsp;&nbsp; paranatinga news",
+      "pub_date": "2026-12-27T12:12:03+00:00",
       "states": [
+        "MT",
         "PA"
       ],
       "categories": [
-        "cooperativismo",
-        "territorio_centro_norte"
+        "geral"
       ],
-      "score": 78.7
+      "score": 63.4
     },
     {
       "id": "ced6dc610bda",
@@ -26,87 +26,59 @@
       "source": "\"Sicredi\" - Google Notícias",
       "feed_name": "Google News: Sicredi",
       "description": "Três Agencias do Sicredi das Culturas RS/MG celebraram 4, 6 e 7 anos de atuação na região &nbsp;&nbsp; Muzambinho.com",
-      "pub_date": "2026-12-26T12:05:52+00:00",
+      "pub_date": "2026-12-26T12:05:46+00:00",
       "states": [],
       "categories": [
         "cooperativismo"
       ],
-      "score": 63.5
+      "score": 55.9
     },
     {
-      "id": "4cc9bfb0f16d",
-      "title": "STJ mantém suspensa cobrança de R$ 1,9 milhão do Sicredi; fazenda dada em garantia vale R$ 33 milhões - JBNEWS",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSWVGblZBVmZKLV9vNWpyR0cyU0xrdFJ3VU1RX3h2Q04wdVpQcWw5NU40eUh0VkVGOVJCLU5OYnZMbE0tYUpLU3FUNjNiV1VPSWE2b01sWTJVZmllV19xejUyV2p3QWlwY1NGeXE2TEY4bFc3QzVmRk9iWTFSaGRIdEhudi00SmpxVG4xLUE4SkVXSWduNDIyVm9hcHdwZjRSU3owYzdodkF6eFA0N05RaFdRaXExZ0RTcW9TT0Z3?oc=5",
-      "source": "\"Sicredi \"Mato Grosso\"\" - Google Notícias",
-      "feed_name": "Google News: Sicredi Mato Grosso",
-      "description": "STJ mantém suspensa cobrança de R$ 1,9 milhão do Sicredi; fazenda dada em garantia vale R$ 33 milhões &nbsp;&nbsp; JBNEWS",
-      "pub_date": "2026-12-25T02:38:47+00:00",
+      "id": "55c4bf236942",
+      "title": "Carteira de consórcios do Sicredi mais que dobra em três anos - Maracaju Em Foco",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaVJ5dlduYmY4Z193aDNZeHhFaDVBWlNfZElJQ2Yydmo1SFBpM21TMzBtUDNIOGxvRFQtZmV6eEVzLVBPUHRNRXhaTFZVeVE0S1hRT3EyUWdMTGVJc0NIdWFFOEx2b1ExZkxBS3AydWpucmhSRk1IVHRraGVyVjZLalVxVmhPeG10b0ROemhxWENpUTNoRkwzaEJVWXJSaTdNbFprOVBaNk4?oc=5",
+      "source": "\"Sicredi\" - Google Notícias",
+      "feed_name": "Google News: Sicredi",
+      "description": "Carteira de consórcios do Sicredi mais que dobra em três anos &nbsp;&nbsp; Maracaju Em Foco",
+      "pub_date": "2026-12-26T09:53:17+00:00",
       "states": [],
       "categories": [
-        "cooperativismo",
-        "territorio_centro_norte"
+        "cooperativismo"
       ],
-      "score": 61.1
+      "score": 55.2
     },
     {
-      "id": "bc3c824b219b",
-      "title": "Parque Novo MT atrai grandes eventos nacionais e abre novo mercado para o turismo e a economia de Cuiabá - JBNEWS",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLWVqZGNsOUlPLV9aUERNVDZtYWVGZXE5UkZnazg5dUUtd2E0b04xWlZUZDdZOTFCR2s4Si1XMVlQYjctZmFab1hhWmw2TksydjlEY2hqZ0N6V1JCYl90LVN4cGplcFZJeGNsNHdfUzdLX0pyUkptWnEtRWJXRHlUMXZRMmRSUDRoR2NPalVlRzlQbmVndFBVRnVWaFBHOG1YaXdDSnB0bjJFck5OTEdJWHNxdEU3R0paSlI3cGpLcUFLNDls?oc=5",
-      "source": "\"economia Cuiabá OR Sinop OR Rondonópolis OR Sorriso OR \"Lucas do Rio Verde\"\" - Google Notícias",
-      "feed_name": "Google News: economia Cuiabá Sinop Rondonópolis",
-      "description": "Parque Novo MT atrai grandes eventos nacionais e abre novo mercado para o turismo e a economia de Cuiabá &nbsp;&nbsp; JBNEWS",
-      "pub_date": "2026-12-25T13:18:47+00:00",
+      "id": "dff33c6b729e",
+      "title": "Enquanto governo de Roraima cancela festa, Marília Tavares será a principal atração do Réveillon de Porto Velho, em Rondônia - Roraima 1",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRU1lYzFQLVItX0tlekZWdjhXaHhuSXI5bExEOHlyd09wSEs1cC1rOUdFX2ZUUm9TcHBuczNVVGNoR2JUTktrQ0pZaTU3M2ZZeEMzVl8wdzI5eE9rYjdLcm5JMjU0QzhRTllEWDFYcDlvR3o0YnduaXAxUlc0V2NQRUdfc0FyaHQwNnhzUFVkczlvb1pNUU54MVNOSjVHa3k4c2Q0Qmx0Y1FReE1iYkZUUURXSWdRMUF1M1Z2T3FxRlRSU1hpN0FnZDZKVXhtTC1uQ1p4NFJqUnFwREt0TFVIVw?oc=5",
+      "source": "\"Rondônia economia OR \"Porto Velho\" OR \"Ji-Paraná\" OR Ariquemes\" - Google Notícias",
+      "feed_name": "Google News: Rondônia economia Porto Velho",
+      "description": "Enquanto governo de Roraima cancela festa, Marília Tavares será a principal atração do Réveillon de Porto Velho, em Rondônia &nbsp;&nbsp; Roraima 1",
+      "pub_date": "2026-12-27T13:10:06+00:00",
       "states": [
-        "MT",
-        "PA"
+        "RO",
+        "RR"
       ],
       "categories": [
         "geral"
       ],
-      "score": 56.4
+      "score": 53.7
     },
     {
-      "id": "170e6b739afb",
-      "title": "Sicredi na COP 30 reforça a importância das cooperativas de crédito como solução estratégica no enfrentamento aos desafios climáticos - Sicredi",
-      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPbGIzY3MyNmFpQTlHckZ2LWFGdERaZVhGdDl1ZzA0MUt1SmJFY09ESHpfdEhGcDRGbTZMWXBGeWZwV1RMYnd6SWJ5WEFuSHh6TzBBSVgtWTBXRHdnM3M2QWg0SVozeTY5R253ZGR6bk9LTWFKaEg5bmZtTEJxUnZmR0lZdlR4bnE4cEdHbUp4ZF9FVHZWcHdvdHpob3VDcnN2UWdxa2U3R3dnbXpaTGlhRXp2cEFLZWoxaklnbzJCXzBaUHBMblRQc1NWTld2M1ZSS0UxT3dIbm5KZWhMVng5VUltZ2YwcjA2MkVadnliNzBMM0h5NGYtTjllU3JjekxrTXZCckpoamJ2OThoYUM4RW16SHF6QU9LeG1CM1VOT0QyaEY1Q3BtZg?oc=5",
-      "source": "\"\"Sicredi Grandes Rios\" OR \"Grandes Rios e Biomas\"\" - Google Notícias",
-      "feed_name": "Google News: Sicredi Grandes Rios e Biomas",
-      "description": "Sicredi na COP 30 reforça a importância das cooperativas de crédito como solução estratégica no enfrentamento aos desafios climáticos &nbsp;&nbsp; Sicredi",
-      "pub_date": "2026-12-24T18:50:35+00:00",
-      "states": [],
-      "categories": [
-        "mercado_financeiro",
-        "cooperativismo"
+      "id": "cd1b4f178ae4",
+      "title": "No interior de Mato Grosso, esta cidade da soja mais que dobra a população e cresce a um ritmo quase 12 vezes maior que o do Brasil - Crusoé",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QcXZoOEJ1UHVxT25Va1NyVmR3RUR6Vk5tSHRKcHdweGM3eVd4LUJ1SUlkSE1oWE9IeTdtOFVid1hiWU9kMWdqT2NtXzRaN1VjNkxyYmpXalhuV3FIeERoQlkyU0FadTY0Y2t5d3kxQVlBNGI1N2tDeU5n?oc=5",
+      "source": "\"agronegócio \"Mato Grosso\" soja OR milho OR algodão\" - Google Notícias",
+      "feed_name": "Google News: agronegócio Mato Grosso",
+      "description": "No interior de Mato Grosso, esta cidade da soja mais que dobra a população e cresce a um ritmo quase 12 vezes maior que o do Brasil &nbsp;&nbsp; Crusoé",
+      "pub_date": "2026-12-27T15:50:00+00:00",
+      "states": [
+        "MT"
       ],
-      "score": 55.7
-    },
-    {
-      "id": "b39a1d0c7c3e",
-      "title": "Sicredi firma convênio com a Prefeitura de Sarandi - Sarandi-Pr",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQlc0TU5TZTVUSmNNaEFaM2RMaU55bFNrNEp1TEhweGNDWWFVRlR3Z1VlTkNlelczUnF1NWVja3VnN2ZIN2l5UmI3RXNWZFQ2UHE2eTl2MG56ejhqMXJPY0VWaDlFSTBSLXB5d0VaTTlTQmtPcEI1M09tdnB4SjFHcndpWF81bU5yeWM5aXpfMHV5cGZCRlE3TGlYZUR1QnZiT3FiNUsyOXNGdVJ5NU44?oc=5",
-      "source": "\"Sicredi\" - Google Notícias",
-      "feed_name": "Google News: Sicredi",
-      "description": "Sicredi firma convênio com a Prefeitura de Sarandi &nbsp;&nbsp; Sarandi-Pr",
-      "pub_date": "2026-12-25T08:54:22+00:00",
-      "states": [],
       "categories": [
-        "cooperativismo"
+        "territorio_centro_norte"
       ],
-      "score": 55.0
-    },
-    {
-      "id": "4d21aa12c6f7",
-      "title": "Com estratégia que integra tecnologia e relacionamento próximo, Sicredi conquista Selo de Prevenção a Fraudes pelo 3° ano seguido - Sicredi",
-      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQZ3lZeHFRbzRub3k3UGtBeVNqbjFpbEg5TElFYlFtY1JmS1hxOWljTzlZSFpWS19TX2hTU1NHQ1g4RjVmc3VTUExUZjJxTzlJM3NNb19QUFlYUlp0LWNqZmZ5VjdrMElLd2lyUWgyMUwxWXNva202OWh4aGQzQmlaSUVjZXF3NlhlcFoyNk1iR3VrUzRLOWZqLW42LXlwQkkwdlZ0SkdzYjQ2UG1DNEZuYzNMOEp4a29WZGRxYm1INXpjQ2VjNVdibXRvVXdwSU9mQlNycmJ6MkZFQ1ZseTl1eEI3bERPQUF3OFJzMlB4OU1tNUdjV1d3MmhfdFljM285R29SQ3pTaTRxdGExTnlPR0tuZjJoaF9PUkRFUnBNTDZ6eTdtRzgxQXhteEw5MC03dWFHLUJUWHduV2UwNlk4NVJiTjJodw?oc=5",
-      "source": "\"\"Sicredi Grandes Rios\" OR \"Grandes Rios e Biomas\"\" - Google Notícias",
-      "feed_name": "Google News: Sicredi Grandes Rios e Biomas",
-      "description": "Com estratégia que integra tecnologia e relacionamento próximo, Sicredi conquista Selo de Prevenção a Fraudes pelo 3° ano seguido &nbsp;&nbsp; Sicredi",
-      "pub_date": "2026-12-25T06:24:40+00:00",
-      "states": [],
-      "categories": [
-        "cooperativismo"
-      ],
-      "score": 54.3
+      "score": 52.6
     },
     {
       "id": "5ac72d04812f",
@@ -123,7 +95,7 @@
       "categories": [
         "geral"
       ],
-      "score": 54.0
+      "score": 46.3
     },
     {
       "id": "04939fd03312",
@@ -140,7 +112,23 @@
       "categories": [
         "geral"
       ],
-      "score": 53.5
+      "score": 45.8
+    },
+    {
+      "id": "d161a84967df",
+      "title": "Endividamento recua, mas inadimplência cresce entre famílias cuiabanas - Diario de Cuiabá",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN1oxcEZlQVdpcWh3dllUODVBdWlXeUNKNXZJOUxGbDNPcF85WmlBMzBlMHI4cW8wUUJNUmptR1BTWlZFalFwbDVCSVM1aXZDdGlRbTk3ZTFMUE5fRGdwZjhOcU5UakpndGxNZG9ldFlSa0pDQXFWYkNycEFuWktXUmJaTl8wVTNHWXJGdjN4TTVxUFdSRTF1c0VpVjAxZXZpbWE4RXhjdkd5QmJMVUg4WXNTUGhPWmF1Nm84?oc=5",
+      "source": "\"Febraban OR inadimplência OR \"crédito bancário\"\" - Google Notícias",
+      "feed_name": "Google News: Febraban inadimplência crédito",
+      "description": "Endividamento recua, mas inadimplência cresce entre famílias cuiabanas &nbsp;&nbsp; Diario de Cuiabá",
+      "pub_date": "2026-12-27T03:00:00+00:00",
+      "states": [
+        "MT"
+      ],
+      "categories": [
+        "mercado_financeiro"
+      ],
+      "score": 45.5
     },
     {
       "id": "811e21249425",
@@ -157,159 +145,16 @@
       "categories": [
         "geral"
       ],
-      "score": 51.1
+      "score": 43.4
     },
     {
-      "id": "6b22e65bcdb7",
-      "title": "Sicoob chega a 11 milhões de cooperados na véspera de Natal - Let's Money",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSGJtSkgwX1lKbXd0NXUtMmlISlhPVV9SYWpRTHJHamJTNm5aeXEyLWRtTk03RmRPTm5Cak42MjNUYWZXS0RzZHVnVHVTbjFKTHFTM0RJeERLazB3dVpnUTBJeTgwVnRmR1RUc0w1NWpsN3lSLWZFdDFaRl85NUpDNjZuVlFaY0tjMU5OR2h3?oc=5",
-      "source": "\"Sicoob\" - Google Notícias",
-      "feed_name": "Google News: Sicoob",
-      "description": "Sicoob chega a 11 milhões de cooperados na véspera de Natal &nbsp;&nbsp; Let's Money",
-      "pub_date": "2026-12-25T13:24:43+00:00",
-      "states": [],
-      "categories": [
-        "cooperativismo",
-        "territorio_centro_norte"
-      ],
-      "score": 49.5
-    },
-    {
-      "id": "5612a72404cc",
-      "title": "Sicoob chega a 11 milhões de cooperados - Portal do Cooperativismo Financeiro",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTDdlZDJqcEJJXzhZajNmYm1qOC0zVGxvUGZJVzFWWGM0RkY4Rm9fN1VWeDd0dmVuSWVVaHZuMWd6WHZfcXVoNGk1ZnZMcFdNZnZ1RFNHUzMtT0NrTVAxVTZhR0VscHFfYUUtLWZaOS04UGFFdko5ejJacGxJWEdCSE84WE9Bekcxbno2MUtWcERuZw?oc=5",
-      "source": "\"Sicoob\" - Google Notícias",
-      "feed_name": "Google News: Sicoob",
-      "description": "Sicoob chega a 11 milhões de cooperados &nbsp;&nbsp; Portal do Cooperativismo Financeiro",
-      "pub_date": "2026-12-25T10:41:23+00:00",
-      "states": [],
-      "categories": [
-        "cooperativismo",
-        "territorio_centro_norte"
-      ],
-      "score": 48.6
-    },
-    {
-      "id": "865d5efc5fe9",
-      "title": "Cresol paga R$ 344 milhões em juros sobre capital social - Portal do Cooperativismo Financeiro",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOUt6VlNoVG1SVUNRazBib2x1b1l5Z0o2cWQzc05iMjVqb3hLaHJyRzFWTURyWjVwNlhJcjhtNTR2a3ZzaVhqcGR5aGpkWkM2S05UdXBmUGI0ZUtVNnVta1VsLVhVZzBRbVFaU1ItckFMaW9rTnA0NE5tQXlDTW9fUXJYRnQ2ZFFFX3RaRVdQdGZLQ0FnVUtrNGdkNEl4WXlGUGFESXFCVQ?oc=5",
-      "source": "\"\"cooperativa de crédito\"\" - Google Notícias",
-      "feed_name": "Google News: cooperativa de crédito",
-      "description": "Cresol paga R$ 344 milhões em juros sobre capital social &nbsp;&nbsp; Portal do Cooperativismo Financeiro",
-      "pub_date": "2026-12-25T09:43:58+00:00",
-      "states": [],
-      "categories": [
-        "cooperativismo",
-        "territorio_centro_norte"
-      ],
-      "score": 48.3
-    },
-    {
-      "id": "17fac926154c",
-      "title": "Cresol reúne jovens na 7ª edição do Juventude Conectada - Conexão Safra",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWGxVQm9nVlZ6aXBEdjFrTWJDWlY2bWd1UnJISEdtUGRCQlZjZzNaVzdONW1CM0Y4bVZZU2NtM2FBeEp5V0F4MnVIcGxjNFl1ckx6MGw4N3ZzVWl5N3RpWXNjcnBaWUMxVFZhYWo3U2NweVpsUmVqMlhqVGhNOVBoMkRtNlNkeW5kTEtudnVub0Z6dm1pVWMzWnI1aGQ?oc=5",
-      "source": "\"Cresol cooperativa\" - Google Notícias",
-      "feed_name": "Google News: Cresol cooperativa",
-      "description": "Cresol reúne jovens na 7ª edição do Juventude Conectada &nbsp;&nbsp; Conexão Safra",
-      "pub_date": "2026-12-25T07:22:00+00:00",
-      "states": [],
-      "categories": [
-        "cooperativismo",
-        "territorio_centro_norte"
-      ],
-      "score": 47.6
-    },
-    {
-      "id": "4f81a7fde175",
-      "title": "Academia de boxe em Manaus faz mural de grafite em homenagem a empresário morto em acidente com UTV em Roraima - G1",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNMjdZWHNGYW5LTWtLajRBMjRTX1pKUTdEbjB0dno5UHUyaldUWWtSZ0p1d255NDM5UzY5bDJzSVlhNWF1ejJQOVNZVndwejhVekdrRHR3eGpWaGUzUnFPTmc1QlA0TFhRMzBUYWdzNEpfNjJiWURkUi1sYXZQZzdlSVlrbzVxbVp0R1BtSVA4cS1GemFtR2d0b21LVHkzeERSdHJaT2tQb1Znem85bWhmQ1ZVX2kwdV9XSmRLbDBaZUU1cEtJMUxheHo1aVFuallBSnA3QVRnWF91V2Rld3ZhWTFfTHptcjdYbTZkLXl5SnVPSkJ3bEJfYVBFS2jSAYsCQVVfeXFMUG1mcmdYQ2FXSGlBQ3pScEVkSWlqRTZURmJBVS1JeUxOc2xVQUZpQkRsRGpjMDBXMGlnNG91MHpDalFiVTNmYkJ4RU5GUUFZcDRPMGdzVWRidkxlYWE4UldqREJuTXVYWmhKdVFJeTRVX2FCVGVPa0lPV0VCbUxsbGs5YzBSMVNkMm9uLUdDYUN5Vm1GZF9NeGtMbHF2T196MTZ3U29Eb1FTUVd2d2pzSG1kQkg0aG1WSkJ5OFlvdUtLR05CUC1kUmZzRE9JNW9NQVRrZEdnMkhmS25HbkpPdDhTQjZwcTE0VmJ5LUMxVWJSLVRKMHhlUTAtUEZZZmpQOUszb3ZqOUpzUlFz?oc=5",
-      "source": "\"Amazonas economia OR Manaus OR \"Zona Franca\" OR Parintins\" - Google Notícias",
-      "feed_name": "Google News: Amazonas Manaus Zona Franca",
-      "description": "Academia de boxe em Manaus faz mural de grafite em homenagem a empresário morto em acidente com UTV em Roraima &nbsp;&nbsp; G1",
-      "pub_date": "2026-12-25T14:42:27+00:00",
-      "states": [
-        "AM",
-        "RR"
-      ],
-      "categories": [
-        "geral"
-      ],
-      "score": 46.9
-    },
-    {
-      "id": "299f4476e49c",
-      "title": "Sistema OCB-GO articula parceria para levar CoopGO a Aparecida de Goiânia - stgnews.com.br",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUldmT3BCbU10TFRXNHRGYzMyTzFnQUpiMEZEdlViQnRFR1p5TjRTTktuME85RGdnQjA4X3lVZlpQb0oxcENIdVdMLTdmSGZOd3V3c29xZVp4eTZtZFZ5aWZaQnJXa21KajJjOWdqS3dkR1djSUJ1a2RNM1MyVmYyQVN1RWRUMmE0eGhleFBMSk5YclNzLUY2S0NnTl9UODktdHpJSDNwRXp1UTZCcmFDNkNEck41aVp2SGc2RDBpVWJheGE1XzhFZ2FXaWdKMk85dExoRlhzOWtra01MWC14dnRPaDBfb2x5ZGczQ2FOVVN6YkFvM2F5UzJUUnhFN2lj?oc=5",
-      "source": "\"OCB cooperativismo OR \"sistema OCB\"\" - Google Notícias",
-      "feed_name": "Google News: OCB cooperativismo",
-      "description": "Sistema OCB-GO articula parceria para levar CoopGO a Aparecida de Goiânia &nbsp;&nbsp; stgnews.com.br",
-      "pub_date": "2026-12-25T10:25:18+00:00",
-      "states": [
-        "GO",
-        "PA"
-      ],
-      "categories": [
-        "cooperativismo"
-      ],
-      "score": 45.5
-    },
-    {
-      "id": "632e8126490b",
-      "title": "Justiça suspende restrição para registro de atletas do Amazonas FC, mas 17 transfer bans da FIFA seguem ativos - Portal Esporte Manaus",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZEdMdWtoRkVucU8zZ1BMRzJtdWZfOGtob2ZrcUhUelk1TWRMaFk0SmkwSFBTX3RydzdyYU1mdkxEUlYxaTZuRTEyZWNNRktqYlFCWGp0eVBXLW9fU016SXhQRFJLV0hnTnZINE5qSE1xUjc3SzByTXBER21waVVQazBvRVZ6c3lfbkJKYV9YVW5tU293LTRvbVUxakRjMklCWU01alllb0loOElQUElyWUplSkFQQ1JVRGRqbEF5ZHgzUTdQQU8teTBTWGhOMlRmMV85QVBOWUs1SHc3Z1HSAeYBQVVfeXFMUFZaaEtoMWJza24zNkZ4LXprdUVyX0tndmNNQkRQWFVYb0x0SzYyU1h3VGpkbVBIRTFhcWJINnZ4bU1HY09VTEY4QXEtLUJtanFUUDd1NEpCNlBfSjQ1a1BHcGUtNk1KSkZDQVdOZThfb19QQVE2RjdibXJOZWlrZ3ZJenltcm45ZVZna090dEZzRnZ0MUw4TmNja3lCR1llSjd5Yk52SXI4aHI3QWtoYzljWmNRV1JkU0N6RjNna3dSVXhXY1Z3MENsQkpDQU1WWTVvT3NFTGlDRFZFWFdVOWhwaTRXR3c?oc=5",
-      "source": "\"Amazonas economia OR Manaus OR \"Zona Franca\" OR Parintins\" - Google Notícias",
-      "feed_name": "Google News: Amazonas Manaus Zona Franca",
-      "description": "Justiça suspende restrição para registro de atletas do Amazonas FC, mas 17 transfer bans da FIFA seguem ativos &nbsp;&nbsp; Portal Esporte Manaus",
-      "pub_date": "2026-12-25T08:00:00+00:00",
-      "states": [
-        "AM",
-        "PA"
-      ],
-      "categories": [
-        "geral"
-      ],
-      "score": 44.8
-    },
-    {
-      "id": "33846b5b02ad",
-      "title": "Cuiabá investe R$ 25 milhões em medicamentos e alcança 90,6% de disponibilidade na rede municipal em 2026 - MT Agora",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaEpHQlMtVjFKYWpLdjI3MklIR3lJSHlsWDlwel9yOFlVbkhMTU4wRXUzcW1nUmZ3NEZWTW10MWFUamJfYVZpMkljdG9mUDYyX19FQzlOWUYybmNTQVlBVk1rMFJkT3FWbUIwbmMtQUF1RDNMR3g1aU41ZUdBUXA4OWlCQWN5MVR3aG1rLU00aFMyWmt2SnZmc1lYMDN6UmMzTFB6SXpmMmlvS1pTdU5RNnJoYUxEMWRaNEF2ZUs5Yl85N1VKbUg5M1BrcWFpLVVfSC1FaTdOVlY?oc=5",
-      "source": "\"economia Cuiabá OR Sinop OR Rondonópolis OR Sorriso OR \"Lucas do Rio Verde\"\" - Google Notícias",
-      "feed_name": "Google News: economia Cuiabá Sinop Rondonópolis",
-      "description": "Cuiabá investe R$ 25 milhões em medicamentos e alcança 90,6% de disponibilidade na rede municipal em 2026 &nbsp;&nbsp; MT Agora",
-      "pub_date": "2026-12-25T12:08:06+00:00",
-      "states": [
-        "MT"
-      ],
-      "categories": [
-        "territorio_centro_norte"
-      ],
-      "score": 44.1
-    },
-    {
-      "id": "0638686303b7",
-      "title": "14 personalidades de Mato Grosso que se despediram em 2026 e suas contribuições - Gazeta Digital",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPekczOG9wOE02bHdUTW5yakdtWDlpVW54N25WbTVhM0Q5TEppOHZyWVRobWVDRmNvTGV0ejdXN1U3MVE2akdQSjFNRzh0UkhxRlk4LUNCSldOZzNPSkk2U0pNS2V4aFpTMHJlQU5KY2N0T3I0YzB2WXFrVVEzOENXSFpEanpacVhFUUREekZETXgxVjlDLXc1WHB6TnpwOGhoVDBGR3FyRzdUdEZiMm5KMUZRRVRlaHRjdjVRTWd3RFhzYl80b0ZOVktLZXRZbW1aa1Jr?oc=5",
-      "source": "\"cultura Cuiabá OR festa \"Mato Grosso\" OR rodeio \"Mato Grosso\" OR sertanejo\" - Google Notícias",
-      "feed_name": "Google News: cultura festas Mato Grosso",
-      "description": "14 personalidades de Mato Grosso que se despediram em 2026 e suas contribuições &nbsp;&nbsp; Gazeta Digital",
-      "pub_date": "2026-12-26T12:00:00+00:00",
-      "states": [
-        "MT"
-      ],
-      "categories": [
-        "geral"
-      ],
-      "score": 43.5
-    },
-    {
-      "id": "03415cf9e75d",
-      "title": "Previsão do tempo hoje para Porto Velho (RO): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite - G1",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQNjdIaE40Mng3bzYtZG9xekQ1UWZGcFlwYUZBVVQ5ck5HZDN4M2s0OTJZWXZ3UFFLWVpVZjlrRmtmLU9hWkpiZDFCUkc0c254MUE4Q0dJb1ZMSUpPelFWNGVoZGlSaDFTQ0F4dkg3QnpjMmJJVURoakc5RllHamhuWWY4c25qS0hnYWlhSWthMHEtZmVjbVNYYXg3cnJkTUg2UlVYdEdoMUE5VXcxdVR5TkFYbEZOUk9EQXN4SnJDLWs0bkYwYlV2YmhHcGpuYXpjMjVNMm9YMlVVa2MzV1hidTNQR3pSV2Roc2JDNmpaajd6cVZfRWx1OURHdHc0YXUzNHJKTHFhYXI5Z9IBmAJBVV95cUxPVDhndUx0TnpROGk1TUltS1VaeGJpc2NNdTdpLWNxLW1qWTdxenB5SHpkVmpCODFDZUIzLTNKZm9BZHJUUWFxRkliU2txSlp1VlJOWTJhNmpWV3FESDNpR0N3XzBjREFFUUsyLWE5emptYVNKS1hrc09Yalkzb1pJb0lHUjlmaG5BNFlQbGFhTXJLcDZ0NEllakdSYkpDY3lFTWV1YjYtUEJRT0NaeVhwMXh2cHQ2MHNsa3hYVjJuVmhTVGhRLTg2dDFsUF9TYUJycVRCeXFsSFZFd3BvWlFlVXd0QzRSdGJvVkxIdXVqc3kxSENjdTIxWmFHSk45NXNEb2hvczZsTTVTTFZBclRUT2pUQ1BtODM5?oc=5",
+      "id": "dc308fe3a49e",
+      "title": "Feirão do Produtor em Ji-Paraná - G1",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVENyS3h5YXotVkNBYTNRZmNoeUZ5YWdLLUhTSWJDV1ZmaUhYYnhpVGo0ZzNUOC13U0dTZHZKdUZTS3ZoMFRGMWxFaUJCcFpNYlNUX21nVmNrVDVTQndSRkY3NjFsMGwtUFlWdjdSMGhmcnV4UHIzTFlPRjlqdXhJcGZXcDBXUTdYVHNtT3N4ZllMWnRxVkdfZ3FWSDBLeHF5ZkdPTzRkNlZzbENfVVhfTDVCSGRMVERrNlJXeNIBywFBVV95cUxPSENJeWpuUVFZSXE3NVVMQlQ2TjdMSV9XMDAxQjdTWUFDaXlNTnh3T1pjMXVLM1J4RURiQTZJS01qRnF2aklKSnNLVjN6c0tOa1BBQUNyQVAtenp5aHlaYm9OTHh5VHVZc0dkYUladkhPTU1LYklOUnJ6c2FtZEVWemF5c1RuUHRUUGdiUzlSRk5zX1FPLW84eGE0UWx3cEpnQmlMSWhrY29CNHlKeDZJV2liWjFxRU9VRTRnSnBYUTdETFhiVzI1YWVqNA?oc=5",
       "source": "\"Rondônia economia OR \"Porto Velho\" OR \"Ji-Paraná\" OR Ariquemes\" - Google Notícias",
       "feed_name": "Google News: Rondônia economia Porto Velho",
-      "description": "Previsão do tempo hoje para Porto Velho (RO): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite &nbsp;&nbsp; G1",
-      "pub_date": "2026-12-25T04:01:33+00:00",
+      "description": "Feirão do Produtor em Ji-Paraná &nbsp;&nbsp; G1",
+      "pub_date": "2026-12-25T20:54:59+00:00",
       "states": [
         "PA",
         "RO"
@@ -317,87 +162,167 @@
       "categories": [
         "geral"
       ],
-      "score": 43.5
+      "score": 41.1
     },
     {
-      "id": "923ae81e80ec",
-      "title": "Retrospectiva: Cultiva Sinop chega a 73 bairros e amplia arborização do município - MT Agora",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObXl2THFEc051SkRRU0c5S1BkV0FZR094YTVKeUNaXzJ4NUZXMm1NUXNNaF91Y2RhbUIxVmNfS3FsNFZtMTJkTDlmMV9GNm5YRW5UYjdQWXlXb2prakdUUy1wNkJXblFONktzWDB5Z3FmLVlJRGZfSjhoaUpWV3g0c3M5ZTE3YTcwWEhiR0U4VUNHaktTUU1uUWpwalRsWlZaRm9FRE1tN0wyUzF3VnZzYTA0eXJfMXBIcVE?oc=5",
+      "id": "00429145bd8b",
+      "title": "InPacto Lucas acelera projetos estratégicos e projeta município como referência em economia verde até 2033 - Prefeitura de Lucas do Rio Verde",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPbFFnZHZGcXM2LW9ocnYwNEFMbFZRVzVRcmJkNkptREg4VXh5TS03c3RTeVR2akRGYmlTTGJiLTdyckFrTmRtV3pZbk5zRG53emV4cUZHbkhHdWF5RnBOb19TWUFPNlQyV2s0dVJQX2lsMC1McVpEZnpybGRYSUlJdXIyczhkcExUMDhMTlQ4VUJqMmdfTUFvdktNSTd1ZXFJRHFQbl9xaWRvcTRBMXk2bV9VOXMtZktjZWUwZTI2aHdCcGNQYV9GRWpXUEdCa3JmNHJxMG1lZEhSelY1allHSXBlaVRNVkF6Qnh3Nng4b3pfUQ?oc=5",
       "source": "\"economia Cuiabá OR Sinop OR Rondonópolis OR Sorriso OR \"Lucas do Rio Verde\"\" - Google Notícias",
       "feed_name": "Google News: economia Cuiabá Sinop Rondonópolis",
-      "description": "Retrospectiva: Cultiva Sinop chega a 73 bairros e amplia arborização do município &nbsp;&nbsp; MT Agora",
-      "pub_date": "2026-12-26T10:03:04+00:00",
+      "description": "InPacto Lucas acelera projetos estratégicos e projeta município como referência em economia verde até 2033 &nbsp;&nbsp; Prefeitura de Lucas do Rio Verde",
+      "pub_date": "2026-12-27T01:35:02+00:00",
       "states": [
         "MT"
       ],
       "categories": [
         "geral"
       ],
-      "score": 42.9
+      "score": 40.1
     },
     {
-      "id": "749cd708f4d9",
-      "title": "Cuiabá tem 204 mil famílias endividadas e inadimplência em alta - Fatos de Mato Grosso",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaGI5MXBWQS00dWNNblY0cENhdEpBaXZ5WWZvTGVnVHI4b194dE9IU3JUTHk0VjZJczBGQVBJU2JEQklzUnZGc0JFSGtRZVJjZHAxTGxJcldxR3E4dWJrWnhUb2FYdFNOZ3EwOE5GdElqSjJmaWFJeEtVZldSVGpINXJoMml3NkJNc2FmZ041U2dVTzZuR1A5aUprSmI4QzFRSmVaM3dQSl9NdFdWekFRQ256eW0?oc=5",
-      "source": "\"Febraban OR inadimplência OR \"crédito bancário\"\" - Google Notícias",
-      "feed_name": "Google News: Febraban inadimplência crédito",
-      "description": "Cuiabá tem 204 mil famílias endividadas e inadimplência em alta &nbsp;&nbsp; Fatos de Mato Grosso",
-      "pub_date": "2026-12-25T17:39:00+00:00",
+      "id": "d4a3430cc3b0",
+      "title": "Secretaria de Educação celebra 19 anos de parceria com o Programa União Faz a Vida - Prefeitura de Lucas do Rio Verde",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa0V3WkswUXotSWpWV21fVlVXdHBzZE9kME5rZmVFckFjNmRnV1RjYjlSd1pjRFZoZkducVdraV9SOXFOU2NFdG9XNUhzTFB0V01uZmY3OExjQzNKcnVGV0xIekZQc1BtdDBnQWstVUpaWXNjLTVYamEwRmpxSHhSMUlmdl96Mm1hbFFpTV9UYWxDWTVoMmxoRk5qYkwtNTNaM0JEczNqQUZkWGJHbjFldkg1cE9Hb2hQb3VLNGtDTV9ILTJ4TFd4OTNvZEtVMmRnQ1E?oc=5",
+      "source": "\"\"Sicredi Ouro Verde\"\" - Google Notícias",
+      "feed_name": "Google News: Sicredi Ouro Verde MT PA",
+      "description": "Secretaria de Educação celebra 19 anos de parceria com o Programa União Faz a Vida &nbsp;&nbsp; Prefeitura de Lucas do Rio Verde",
+      "pub_date": "2026-12-26T23:23:25+00:00",
       "states": [
         "MT"
+      ],
+      "categories": [
+        "geral"
+      ],
+      "score": 39.4
+    },
+    {
+      "id": "c0a30415dc60",
+      "title": "Prefeitura de Lucas do Rio Verde destaca biomassa como alternativa estratégica de energia sustentável - Prefeitura de Lucas do Rio Verde",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43QlNiX1p2aGhpSmxyVlJKRUtCVmk1MGVWdXI1NEdjbE9JZWlwWHp3MnJNaHBXQzdOR0Y3Z3MycTV2QTRUbzRrSURYVFFOcDJlYndKT0xpaTlDMDZCMjhUMncwbw?oc=5",
+      "source": "\"economia Cuiabá OR Sinop OR Rondonópolis OR Sorriso OR \"Lucas do Rio Verde\"\" - Google Notícias",
+      "feed_name": "Google News: economia Cuiabá Sinop Rondonópolis",
+      "description": "Prefeitura de Lucas do Rio Verde destaca biomassa como alternativa estratégica de energia sustentável &nbsp;&nbsp; Prefeitura de Lucas do Rio Verde",
+      "pub_date": "2026-12-26T20:09:41+00:00",
+      "states": [
+        "MT"
+      ],
+      "categories": [
+        "geral"
+      ],
+      "score": 38.4
+    },
+    {
+      "id": "c7e7e9354146",
+      "title": "Estudantes do Pará criam jogo de educação financeira com robótica - Portal Amazônia",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTVRjazZ0anIwQUVjREZrem9WMHpCcmpHVDktcmdFT0xPQ2tEMjRvbWhQakd6UHMxUF9DOW9CMEJBeWotaWlacl9BNzNBdms4X0pDX0NGeC1IaEU5TnlpQm1xNzM5V3VqcXphM3hvRmowcm1nVWN2S1lvZDBsbkFQdzRmYw?oc=5",
+      "source": "\"\"educação financeira\" OR \"geração z dinheiro\"\" - Google Notícias",
+      "feed_name": "Google News: educação financeira",
+      "description": "Estudantes do Pará criam jogo de educação financeira com robótica &nbsp;&nbsp; Portal Amazônia",
+      "pub_date": "2026-12-27T14:00:00+00:00",
+      "states": [
+        "PA"
+      ],
+      "categories": [
+        "trends_comportamento"
+      ],
+      "score": 37.0
+    },
+    {
+      "id": "1631ccc05491",
+      "title": "Manifesto de Vera e Zuleika cobra papel do Estado e reacende debate sobre o Cine Teatro Cuiabá - PNBONLINE",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUVpGa1d2alNldElpS1Z3SUVlRjZsb2V6aExOYmZXeHYyemtON3QyeHg1NkJyU29VUGFvN0QzYnllM0ZZMms0YUIyT2tBMFFLdjY1V2J4bGVNQXZtVmZBbTdZNFE4OEZ6RG5XbmFTS01pOWZVWDhJTmU1aXRxUGYzZlpab2dyRG1HMklLQkZsbTV3N2VQc3dWOThyZG53LU1xbXlRS0tSSkVvdy0xNG1aTWpPajVyRXBqaHlpUEZHZUs0c2FFaXFtMnpjeTBtQldHV0E?oc=5",
+      "source": "\"cultura Cuiabá OR festa \"Mato Grosso\" OR rodeio \"Mato Grosso\" OR sertanejo\" - Google Notícias",
+      "feed_name": "Google News: cultura festas Mato Grosso",
+      "description": "Manifesto de Vera e Zuleika cobra papel do Estado e reacende debate sobre o Cine Teatro Cuiabá &nbsp;&nbsp; PNBONLINE",
+      "pub_date": "2026-12-26T11:54:00+00:00",
+      "states": [
+        "MT"
+      ],
+      "categories": [
+        "geral"
+      ],
+      "score": 35.8
+    },
+    {
+      "id": "590cea262b6d",
+      "title": "Escolas de samba de Manaus definem ordem de apresentação de desfile - amazonas atual",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSXozS0xYdHc1UTRGak5pdzRGdHl6YWNHZ1p0S1R1NDlxUGZ6QW1XWUFnd3VPamh1Mkx4cnNiaEdFQkt2c3JMTllycXRrWG80YzBlU2NPSHFIWXloY2hoOW9vU3RZYUFzaktPVXVMcE5PdFZyc2NoTC05dnltZVJ1bkRqR0FwbzRrZEV2S09QS01UT0tZQnlnNHNHXzZIUQ?oc=5",
+      "source": "\"Amazonas economia OR Manaus OR \"Zona Franca\" OR Parintins\" - Google Notícias",
+      "feed_name": "Google News: Amazonas Manaus Zona Franca",
+      "description": "Escolas de samba de Manaus definem ordem de apresentação de desfile &nbsp;&nbsp; amazonas atual",
+      "pub_date": "2026-12-27T14:48:08+00:00",
+      "states": [
+        "AM"
+      ],
+      "categories": [
+        "geral"
+      ],
+      "score": 34.2
+    },
+    {
+      "id": "632e22ff75dd",
+      "title": "Estudantes de Manaus vão disputar competição de matemática na Tailândia - amazonas atual",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa1NpVmNIdUdmY1J5M2NfSlZQOEp6ZkVtZ2FSS0dmdG13ZVRyOEduRVZlVzUyWEtpakd2SDRnVk0yaFp0Mjg1WmktZHdrTlh6dVZ1a0xQd1A3RE1ncGY4MmZveWxEUFRkd0QtQ19WdWkyelZMR0NPai1pWHRfRVl5WUxndWlXZklrRkRqOWZIZzNKOW9kN1YzdkVVLW9mb2xNY1RR?oc=5",
+      "source": "\"Amazonas economia OR Manaus OR \"Zona Franca\" OR Parintins\" - Google Notícias",
+      "feed_name": "Google News: Amazonas Manaus Zona Franca",
+      "description": "Estudantes de Manaus vão disputar competição de matemática na Tailândia &nbsp;&nbsp; amazonas atual",
+      "pub_date": "2026-12-27T12:50:31+00:00",
+      "states": [
+        "AM"
+      ],
+      "categories": [
+        "geral"
+      ],
+      "score": 33.6
+    },
+    {
+      "id": "71471890f438",
+      "title": "Apagão no Banestes: Banco deixa capixabas sem PIX há seis dias, atinge outros serviços e não dá prazo para solução - Grafitti News",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbjM1UW5kSW9tYjRMTzFBRFp2QVIzd0I0aURZTzF3LWJBX3M2QTNndkk1eVBQYkpXdXdwUEstUGxoZmF2a3ktaWthZElzVzlWRHZmVTkyN2Ixam41VVg0VVY1S1czSE1Mc1JNVFJPTTdyVEc0QWpXZ2RaVHpxbXhKYVotLURrSDZqcW9GbE9qYjdVR01BanFTUlVqQlJsd1IwdFZ6M1NFUjJhOHdlcnhDenR6YmZQV0p1X09nMGk2dFJLLTJhU0IzNml6ek9yVGMtYk5LQ21JTm8?oc=5",
+      "source": "\"\"Banco Central\" Pix OR Selic OR crédito\" - Google Notícias",
+      "feed_name": "Google News: Banco Central Pix Selic",
+      "description": "Apagão no Banestes: Banco deixa capixabas sem PIX há seis dias, atinge outros serviços e não dá prazo para solução &nbsp;&nbsp; Grafitti News",
+      "pub_date": "2026-12-26T18:33:12+00:00",
+      "states": [
+        "PA"
       ],
       "categories": [
         "mercado_financeiro"
       ],
-      "score": 42.8
+      "score": 32.9
     },
     {
-      "id": "cc1a7aec68aa",
-      "title": "Cresol Tradição projeta fechar 2026 com R$ 3 bilhões em ativos - Jornal de Beltrão",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQekVkTEVVWGN5elRpQzR3dVRDdEZZOXJJWFk0NmhLUGE5TWV4UmF6dk1LdjF4XzllMEJKeTJqX2drZzVsRFhTdVFPa09sSDBWSGc1OHJkSmgtSElPOGktWmEwYnN2cTdvbzRJUjFkTlZGcXY4REFDNnRBc194ZjlBVjV3ckVZeG1TeUhjSVF5SzU4WlA3Y1VvWlpER1RxUlhPOTlGV1RHYW90UkRxeTQ0eF85V2UzQnFR?oc=5",
-      "source": "\"Cresol cooperativa\" - Google Notícias",
-      "feed_name": "Google News: Cresol cooperativa",
-      "description": "Cresol Tradição projeta fechar 2026 com R$ 3 bilhões em ativos &nbsp;&nbsp; Jornal de Beltrão",
-      "pub_date": "2026-12-25T17:15:17+00:00",
-      "states": [],
-      "categories": [
-        "cooperativismo"
-      ],
-      "score": 42.7
-    },
-    {
-      "id": "2d94aaad41a7",
-      "title": "Fundeb para novas vagas em tempo integral: Manaus registra 4,98% e Estado, 0% até outubro - Amazonas1",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMRHU3dFI4M2pPUGpGRW5Cdy13eUR6NkdUb0x2NmhfLWs1T0N6ZDNZMmR5c2JjM2FKTXp1TnMtMDc0U0s5bGRnOE9vMzNRUlJBTEJuYjRGUFA2MGUybklxN0xnQTR1b2k0QVhPQzNxZUdvQQ?oc=5",
-      "source": "\"Amazonas economia OR Manaus OR \"Zona Franca\" OR Parintins\" - Google Notícias",
-      "feed_name": "Google News: Amazonas Manaus Zona Franca",
-      "description": "Fundeb para novas vagas em tempo integral: Manaus registra 4,98% e Estado, 0% até outubro &nbsp;&nbsp; Amazonas1",
-      "pub_date": "2026-12-24T21:34:00+00:00",
+      "id": "09b599f0a51c",
+      "title": "Rio Branco puxa alta, e Acre já tem mais mortes em 2026 do que em 2025 - ac24horas",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb25WbF9IU0FTT3FGS2wwRDN0R1RXSUMzekhlVE9NMHBsdTFlX3JEOXR3UDJYYzQ1UlZfamFITWNxOUg3TEV6WjlQSWFPcjJfb2V4czY5N2FXMk9td3UwM1VrVXNvU2R3MmVlOHR4Vm9rN2tYS2pWX1J4TWJOdXFEUFhmTHBQV0w2amhlQ1dqWjFyN1E4YzdZR2dhT21jNFZ5Mkh1RVFn0gGrAUFVX3lxTE4tOF9WYnhydTZmVUZVWXhVS2d5QjlaLTRkMWxfeWlhdXROenZDRlJNS21xOTI3Sk9NVmd6aXNHTlRUNzVMREx3UXdSYjFqWWRzN2VrZmpmdjlaOEFzTkllcXJRelhDZnRsdGE5Qk9fMFRWYlQ3dkd0S192MjIzYnE4bWVuVW5BMUZfVW5OZDdsczN6X3ptck54V3h2dmNBZDN6UXBMYnNTeFhRSQ?oc=5",
+      "source": "\"Acre economia OR \"Rio Branco\" economia OR Acre agro\" - Google Notícias",
+      "feed_name": "Google News: Acre economia Rio Branco",
+      "description": "Rio Branco puxa alta, e Acre já tem mais mortes em 2026 do que em 2025 &nbsp;&nbsp; ac24horas",
+      "pub_date": "2026-12-27T10:00:53+00:00",
       "states": [
-        "AM",
-        "PA"
+        "AC"
       ],
       "categories": [
         "geral"
       ],
-      "score": 41.5
+      "score": 32.7
     },
     {
-      "id": "36f540a80962",
-      "title": "Procon Manaus fiscaliza 21 estabelecimentos e apreende mais de 50 quilos de alimentos impróprios para consumo durante operação ‘Natal’ - portal do amazonas",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTzAzM1Bic2dNR3BVSkpDdUpUU3gtWVhEVndlSVExZnJ1aFA0YVh3S2pLMm16UVJOS2pqREpNcGJpV21ZWm8tZkJlem81X1BPNnJtMzJGd1RaSUJNZ09WUVdFWUV3Z0lFbTdieXFCS3d4eG5mZHp2T3hrYzVIZFJUS2Rzd210R0Rqd2wtMFEzWE9wUEZwb25GU2Z5QW5XTGZoNmVXM2NITHFqNWREWDV0NE10MEFXWGQ4NUVPRWtBaVp5d1NoRkNZbUgxajJPU1oxaVlBb2RySlBIcV9xUzk5VS0zcFc5Y01IYU9KaDBwcUFyVzJF?oc=5",
-      "source": "\"Amazonas economia OR Manaus OR \"Zona Franca\" OR Parintins\" - Google Notícias",
-      "feed_name": "Google News: Amazonas Manaus Zona Franca",
-      "description": "Procon Manaus fiscaliza 21 estabelecimentos e apreende mais de 50 quilos de alimentos impróprios para consumo durante operação ‘Natal’ &nbsp;&nbsp; portal do amazonas",
-      "pub_date": "2026-12-24T18:26:34+00:00",
+      "id": "45bcd2794228",
+      "title": "Abel pronto para enfrentar até a Família Xororó, no seu último ano no Palmeiras. Técnico luta para jogar no Nubank, mesmo com 19 shows marcados. Leila apoia - R7 Esportes",
+      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxONnE0MDVHZnppNGk3cE5lNUl4QXhEanBTQkVtb01lWUM5XzN0MTQ4S2pIblpQS21JNlIyeVBQci1ycDIxTTRWZ0piNVNBc1BVMXQ4SXVvT2pQbkpUUmFvZ0k3ZzRETmhoX2tUeTZnUEJHR1NKTjZWMVFOaVgzcjVJcEdjUTlQQmRKZl8yZUNyejlJUUpGeFNic2xFNjdNbXY4SWVVN3V5MWN4eUxJblI4YmhBcE9hMkRCNUJmSmJmVWVZUEV0VTVjMEcxLVd3cjhCTktaRmRzX2FldW1vdklMTTJZY3dRZ2hfOWdoSEtKalpPQmNqaE9XTTZtb0VGS0RlSnN4UXlHUmFZamFGVmZqUjJVX3l6dzV4ZlNRVjZHR2tJX011Tm9pdw?oc=5",
+      "source": "\"Nubank OR \"Banco Inter\" OR \"C6 Bank\"\" - Google Notícias",
+      "feed_name": "Google News: Nubank Inter C6",
+      "description": "Abel pronto para enfrentar até a Família Xororó, no seu último ano no Palmeiras. Técnico luta para jogar no Nubank, mesmo com 19 shows marcados. Leila apoia &nbsp;&nbsp; R7 Esportes",
+      "pub_date": "2026-12-26T14:51:27+00:00",
       "states": [
-        "AM",
         "PA"
       ],
       "categories": [
-        "geral"
+        "mercado_financeiro"
       ],
-      "score": 40.5
+      "score": 31.7
     },
     {
       "id": "d523ecf0f5cb",
@@ -413,117 +338,119 @@
       "categories": [
         "mercado_financeiro"
       ],
-      "score": 38.8
+      "score": 31.2
     },
     {
-      "id": "1766dc533642",
-      "title": "Soja: colheita antecipada convive com crise no campo em Mato Grosso - Canal Rural Mato Grosso",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYl9PMWFIT0hidjJxT04xdnNlZko2SGI2aVd0akFUOW01WDRybXVIMktFWEttUUZJalI5M29odW0tN09DZF9QZm9wMVNoQXdkdlhMNm5oS2ZJM0pBWVJLV1JyZTBUU0x5RjQ2aWI1cElSRHRvNi1nY3Y5WDdGVWF5cHFIeDNCbW5ZTXE1eFhKQlZIczIxYXFWVjFrcl94ZkVWaXBPOWs3ekticU1Yd1hCd1Y3YWFTd2dGWjVJeVRB?oc=5",
-      "source": "\"agronegócio \"Mato Grosso\" soja OR milho OR algodão\" - Google Notícias",
-      "feed_name": "Google News: agronegócio Mato Grosso",
-      "description": "Soja: colheita antecipada convive com crise no campo em Mato Grosso &nbsp;&nbsp; Canal Rural Mato Grosso",
-      "pub_date": "2026-12-24T16:56:40+00:00",
+      "id": "ff9420d93323",
+      "title": "Guarda-chuva na bolsa: domingo mistura sol forte e risco de trovoada em Manaus - Portal do Holanda",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdk1qSDExdWoxdmtJQjFtVFotY2Q4ZzRwS2RBNGVaYmtwOFpwcWFMVmh3a2RlbUhNLUVyaEdHMnUyWjAyT1RQXzlEaU1YczJSZ3Zyb252NUdkbU9FWFUzWkVaTWNpcmxVeWtVMXQ3ZUVBMUdRRFRtWkZtbnpfTEFPSGxIR1NnQlZmdnFvNHNFZUR1Z3lINlhBZzZRbGJ1OUFuQV9fVndURUhyeTM3NFFxc21YUHJtXzFBamJucjF3TnBweERD?oc=5",
+      "source": "\"Amazonas economia OR Manaus OR \"Zona Franca\" OR Parintins\" - Google Notícias",
+      "feed_name": "Google News: Amazonas Manaus Zona Franca",
+      "description": "Guarda-chuva na bolsa: domingo mistura sol forte e risco de trovoada em Manaus &nbsp;&nbsp; Portal do Holanda",
+      "pub_date": "2026-12-27T05:10:00+00:00",
       "states": [
-        "MT"
-      ],
-      "categories": [
-        "territorio_centro_norte"
-      ],
-      "score": 38.1
-    },
-    {
-      "id": "7461e9b1cbc4",
-      "title": "Papai Noel se despede da Vila Natalina de Sinop com mensagem sobre a magia de manter viva a criança interior - MT Agora",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbXIxNzdyQ3Mzb20xdWV2Nk91QXBLNWVHNnhjeWZaNVh4QmI2VURoeWpjeHNzcTV0NE1UWUdmdU5hQnlYM0VXX1pjN29tOUFnTm43aFZMNjZtWlgteFpKajdsMjZSS3FYT05idmF5cm5rQ2JrZzk1TTJZWjloc0FRR0xIVUt1ekFDY3RaZWVDVUNDOVBwcFp4MC1RU2xFNV9JdDBGM2l5SU16M2lWS2xFNkxQdmxIOGRnNjcxQXlLMFNqZFplS1FULWM4TDktMjhmQVZya1c3QV9zZHlHd3pF?oc=5",
-      "source": "\"economia Cuiabá OR Sinop OR Rondonópolis OR Sorriso OR \"Lucas do Rio Verde\"\" - Google Notícias",
-      "feed_name": "Google News: economia Cuiabá Sinop Rondonópolis",
-      "description": "Papai Noel se despede da Vila Natalina de Sinop com mensagem sobre a magia de manter viva a criança interior &nbsp;&nbsp; MT Agora",
-      "pub_date": "2026-12-25T15:04:22+00:00",
-      "states": [
-        "MT"
+        "AM"
       ],
       "categories": [
         "geral"
       ],
-      "score": 37.0
+      "score": 31.2
     },
     {
-      "id": "00429145bd8b",
-      "title": "InPacto Lucas acelera projetos estratégicos e projeta município como referência em economia verde até 2033 - Prefeitura de Lucas do Rio Verde",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPbFFnZHZGcXM2LW9ocnYwNEFMbFZRVzVRcmJkNkptREg4VXh5TS03c3RTeVR2akRGYmlTTGJiLTdyckFrTmRtV3pZbk5zRG53emV4cUZHbkhHdWF5RnBOb19TWUFPNlQyV2s0dVJQX2lsMC1McVpEZnpybGRYSUlJdXIyczhkcExUMDhMTlQ4VUJqMmdfTUFvdktNSTd1ZXFJRHFQbl9xaWRvcTRBMXk2bV9VOXMtZktjZWUwZTI2aHdCcGNQYV9GRWpXUEdCa3JmNHJxMG1lZEhSelY1allHSXBlaVRNVkF6Qnh3Nng4b3pfUQ?oc=5",
-      "source": "\"economia Cuiabá OR Sinop OR Rondonópolis OR Sorriso OR \"Lucas do Rio Verde\"\" - Google Notícias",
-      "feed_name": "Google News: economia Cuiabá Sinop Rondonópolis",
-      "description": "InPacto Lucas acelera projetos estratégicos e projeta município como referência em economia verde até 2033 &nbsp;&nbsp; Prefeitura de Lucas do Rio Verde",
-      "pub_date": "2026-12-25T15:00:04+00:00",
+      "id": "870ce68c6c85",
+      "title": "Segunda-feira com até 10 horas sem energia: Japiim, Adrianópolis e outros bairros de Manaus, além de Itacoatiara e Iranduba, têm desligamentos amanhã (28) - Portal do Holanda",
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPdGl6VGV1bUpfaXdTYkFzSURUc1B4NkZ4OW9KZWlNRk1nQm41WVBwa19rcS1Va0hDM0ZyN29nVmFJTEVSUGRnQzd5VFJneTgtNjlib3dKeXV2ZzhVU0tBSTQ3ei1CRlF1VHhMRUFNTHIyeWZ4emdYSG1rdXNESVEtWlRvRjlRSkkxY21uQUs4TkJ4MENrWkgwMFduckZNbEQ5aTd5Vm5lUmJTSzRLWGF4NlBZUTE2QjZyMTkyUV9mZUZrRTlfVFJpNThsVmNuY3JpSlJsdTVVcGhzRVdKeWtoa0YyeGwzVDRXM2dCMjNXMV9PYl9EZVduZUlMY3R0TUtVQlBvc0V2dlRVV2pLYmJpRkRiQmE1V3RZX1VONHlsdEd0Wmc?oc=5",
+      "source": "\"Amazonas economia OR Manaus OR \"Zona Franca\" OR Parintins\" - Google Notícias",
+      "feed_name": "Google News: Amazonas Manaus Zona Franca",
+      "description": "Segunda-feira com até 10 horas sem energia: Japiim, Adrianópolis e outros bairros de Manaus, além de Itacoatiara e Iranduba, têm desligamentos amanhã (28) &nbsp;&nbsp; Portal do Holanda",
+      "pub_date": "2026-12-27T05:04:00+00:00",
       "states": [
-        "MT"
+        "AM"
       ],
       "categories": [
         "geral"
       ],
-      "score": 36.9
+      "score": 31.2
     },
     {
-      "id": "186ac69def7c",
-      "title": "Polícia Militar apreende 10 motocicletas durante “rolezinho” em Rondonópolis - MT Agora",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWlVrczk2YzN4WEhXaWpKVW1TTWpxV1lZcVZOUHE0QndKTGg3UW5vZ1lsOVpualZyVElXQXZ1SmRqTG81QVJ3Qk9zeFQ1a2YwYUg0S3RzRUg5cVZNbVZqeG9UZW1tTTVLUXBKOEp1YXc0TjNaZlQtOGpZd0dzRkhKVTd5OFJhOC16elhYNWxCVHM1LXhyUnEwYm42UkN4UmVYWGgxTTlia0pCbjVfbHNrTmFaYm8?oc=5",
-      "source": "\"economia Cuiabá OR Sinop OR Rondonópolis OR Sorriso OR \"Lucas do Rio Verde\"\" - Google Notícias",
-      "feed_name": "Google News: economia Cuiabá Sinop Rondonópolis",
-      "description": "Polícia Militar apreende 10 motocicletas durante “rolezinho” em Rondonópolis &nbsp;&nbsp; MT Agora",
-      "pub_date": "2026-12-25T14:53:04+00:00",
+      "id": "5d73e921e7cb",
+      "title": "Mortes violentas recuam no país e no Amazonas em meio à expansão faccional - Portal Você Online",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZlZoVWx3VkQ1RFRZYjBFY2RacGQtMGhqaWVESVFVblJKYUs0Ty1YMi0tMF9xSGZYSDhWdXh0eGUweEstOWNuUVBPSFpTX19YNXJfeldjRTVMLXpDamRRYWcwczBJNkljemJiTmdYZGVNLXFYYXBJT3o0YVRuTXd5Ml9GSWtVdTFMRmctOTZlSno5NVB0N1YxeGdhcXJqaXM?oc=5",
+      "source": "\"Amazonas economia OR Manaus OR \"Zona Franca\" OR Parintins\" - Google Notícias",
+      "feed_name": "Google News: Amazonas Manaus Zona Franca",
+      "description": "Mortes violentas recuam no país e no Amazonas em meio à expansão faccional &nbsp;&nbsp; Portal Você Online",
+      "pub_date": "2026-12-27T04:58:50+00:00",
       "states": [
-        "MT"
+        "AM"
       ],
       "categories": [
         "geral"
       ],
-      "score": 36.9
+      "score": 31.2
     },
     {
-      "id": "5d4cb62986d1",
-      "title": "Parque Novo Mato Grosso consolida Estado no circuito de grandes eventos nacionais - O Documento",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONlNZNFVBNUJTV3NMV3pRV0w4dVhuNWxOODBYdVFhWXlnbW5sa1RPYUh6OFFQYVM1S2pMd3V0cmVlMHJJbTJpa1ZSbDB4TXNpRVRnNDY1bDBuSG1PRGJMeUcwcERqVHVfRC12X1Q1ellsSVVlWlNWc0FxUzM4emx0c3cyZ1V3TTRfXzNRU290dTFUSDBkRTg0c285NW1FS2RBV1BKcDVIVm5vYlNM?oc=5",
-      "source": "\"cultura Cuiabá OR festa \"Mato Grosso\" OR rodeio \"Mato Grosso\" OR sertanejo\" - Google Notícias",
-      "feed_name": "Google News: cultura festas Mato Grosso",
-      "description": "Parque Novo Mato Grosso consolida Estado no circuito de grandes eventos nacionais &nbsp;&nbsp; O Documento",
-      "pub_date": "2026-12-25T14:12:39+00:00",
+      "id": "b3a8ee4aa0e4",
+      "title": "Carnaval de Manaus 2027: veja horários, ordem e enredos das escolas - Rede Onda Digital",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc0VKQTZ4QV9Ma1duS1ljYUtmZGJiejUyX1JvNHMtM181cjZsUkszZkl5ZFdtRUdWTlNvZTVrRVhPblNIQnkzbUhwcGI2TG1xbzJTYUVUUTRQZ0VpbGx6SzBuYmlVN29ETWIwTE9aWG5FdEZzc2JRZ182dFd1SnEyV2NPMWxsSkhKWmNXcUNQeHQ5c25Ndm1VWnFYbDh4d0Q3eXZWeHNycFk?oc=5",
+      "source": "\"Amazonas economia OR Manaus OR \"Zona Franca\" OR Parintins\" - Google Notícias",
+      "feed_name": "Google News: Amazonas Manaus Zona Franca",
+      "description": "Carnaval de Manaus 2027: veja horários, ordem e enredos das escolas &nbsp;&nbsp; Rede Onda Digital",
+      "pub_date": "2026-12-27T00:45:00+00:00",
       "states": [
-        "MT"
+        "AM"
       ],
       "categories": [
         "geral"
       ],
-      "score": 36.7
+      "score": 29.8
     },
     {
-      "id": "f5a6ed023145",
-      "title": "Cuiabá chega ao fim do ano com mais de 204 mil famílias endividadas - MT Econômico",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZTNKRkdKbDFnZnFGWnlWTXp5eUtsRUtobTQ1VW9tN1Q1VFktOEI0aHA5S3l0bEduQjJ1YmN1dF94UEV0UmhGVE0taVU2dzJYQTd2UG1HZG81dWpuVm45b2dEajNhQWJiMHg2X211eUZHV2U3QzFZeko3aWhwSDg4U19MZVliZ1p3RWFGUEs0Rnh3REZyMkVZVHdaU09kVGxMNEZOMm5KY0Y5WFBvLW1FUVVn?oc=5",
-      "source": "\"economia Cuiabá OR Sinop OR Rondonópolis OR Sorriso OR \"Lucas do Rio Verde\"\" - Google Notícias",
-      "feed_name": "Google News: economia Cuiabá Sinop Rondonópolis",
-      "description": "Cuiabá chega ao fim do ano com mais de 204 mil famílias endividadas &nbsp;&nbsp; MT Econômico",
-      "pub_date": "2026-12-25T13:08:30+00:00",
+      "id": "2b33ebc2393a",
+      "title": "PM diz que adolescente atirou contra sargento durante tentativa de assalto em Porto Velho; três suspeitos morreram - G1",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWF9FNTNuVUE3c2Z4aFpIeVBBWk5MZU56Y2ptVkZVaWZHMFFnME5PSUNVVkJuVkFxejY0a2c3RXl4VFFzLUxfY3pKWFRnR2lRa281QzdxMEJsUzdNOFlHbDRkSGxZZXJfaFpQRTcwRnYzanlhQnp3X0FTUkVfNDhHN2dwRUw5RmxmWWlJUXEwSXp0SEhxUmV3Y25fRmRCQXpId29acGxNc2VacEVIU2dqRlNiN1pWSVZDV0ln0gHKAUFVX3lxTE9XR251aFZNbmxuMGxsUG5LQkE5RWJNLXlkUkY2MFJ1WFVSUXhOaUhycUNJSE9xOS1VcFpzUnBNUkx2LVQ0bG5seWRPSW1CVWlxdEVpX1lEbWxLREFyaGV1cjQ1OXl3MFZwb2gwUXgyZm9nZnB5NnpLYmRuS2FUb2xzWHl3c01WcUFHdEVTUDRTRDNqUHgtMDctSGRKRTg2aTJ3YVFsYVU3NTZrUFpxVVl0S0RKTVhYTUptUXM5UVJMWllJeHhzWEE4X3c?oc=5",
+      "source": "\"Rondônia economia OR \"Porto Velho\" OR \"Ji-Paraná\" OR Ariquemes\" - Google Notícias",
+      "feed_name": "Google News: Rondônia economia Porto Velho",
+      "description": "PM diz que adolescente atirou contra sargento durante tentativa de assalto em Porto Velho; três suspeitos morreram &nbsp;&nbsp; G1",
+      "pub_date": "2026-12-26T23:18:00+00:00",
       "states": [
-        "MT"
+        "RO"
       ],
       "categories": [
         "geral"
       ],
-      "score": 36.4
+      "score": 29.4
     },
     {
-      "id": "68265ceeb864",
-      "title": "VÍDEO: Sicoob Credimoc e Turma das Terças distribuem 1.700 cestas de Natal em Xanxerê - Canal Ideal",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMTFwQi1ybF9ZMVZ1a2xkYUVFQTB5MXF0d1BNa1ZwYm5HdE8tNEpJZUQ3cVJVdVJpczZQR3BTSU1zTFBXNm5fYXpzdEkzY0VmMHRIS0FKRnFYa3d4Tnc5bUdzN09GeW9qdTczYjBLSG9DX3hjaDAwY3N6bkRxc1ZBM0FCN0RMeEJueHg4Qm1pU1RvaVc2aFJ4bmd6V2VuLUNFQ1YyMlpPTW5XVnJlblNhNHNTUWhfdUF2dEE?oc=5",
-      "source": "\"Sicoob\" - Google Notícias",
-      "feed_name": "Google News: Sicoob",
-      "description": "VÍDEO: Sicoob Credimoc e Turma das Terças distribuem 1.700 cestas de Natal em Xanxerê &nbsp;&nbsp; Canal Ideal",
-      "pub_date": "2026-12-24T18:43:00+00:00",
-      "states": [],
-      "categories": [
-        "cooperativismo"
+      "id": "3484ab073525",
+      "title": "Acidentes com motos representam 75% dos atendimentos no Natal em Manaus - Rede Onda Digital",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMDJsZmZSNGZ5UVEyQVJBMmJ6Z19RQjhMdW03RHZuN29rblRwNjE3c282cnd6SGtvcmFNSWVCNlMtVExEV2xBMHY4TjMtNmRHRW9oVEVyS3NTSnU3dFVXZ2k1M0RlbVhMM0JXcHBZR1FkN1JlcEVtUmI0eWxyOXpreVpRcHhEZ2xzMFF1ZmhsYlpKM25IR2I2U3FvYnZ1ODdGMmlOS0k2UFNZcXVidEx3?oc=5",
+      "source": "\"Amazonas economia OR Manaus OR \"Zona Franca\" OR Parintins\" - Google Notícias",
+      "feed_name": "Google News: Amazonas Manaus Zona Franca",
+      "description": "Acidentes com motos representam 75% dos atendimentos no Natal em Manaus &nbsp;&nbsp; Rede Onda Digital",
+      "pub_date": "2026-12-26T21:53:00+00:00",
+      "states": [
+        "AM"
       ],
-      "score": 35.6
+      "categories": [
+        "geral"
+      ],
+      "score": 28.9
+    },
+    {
+      "id": "620b410ba3f4",
+      "title": "Kits da Corrida do Teatro Amazonas são entregues neste sábado em Manaus - O Chefão da Notícia",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vRmd2eHBTdnRvMjhwLVBrWFd2dEVRVzNlekphdV9IczVCV281MGx4dVRNUVRGeGlKVFBib1piS25TVFpYM2oyOEpuT3BzV3VCQjgzZzRlYkZQTVllNmtfNTU0cTcydW8tcmtQNVRXdmVPNEdZQVp0Mnl3?oc=5",
+      "source": "\"Amazonas economia OR Manaus OR \"Zona Franca\" OR Parintins\" - Google Notícias",
+      "feed_name": "Google News: Amazonas Manaus Zona Franca",
+      "description": "Kits da Corrida do Teatro Amazonas são entregues neste sábado em Manaus &nbsp;&nbsp; O Chefão da Notícia",
+      "pub_date": "2026-12-26T18:07:00+00:00",
+      "states": [
+        "AM"
+      ],
+      "categories": [
+        "geral"
+      ],
+      "score": 27.8
     },
     {
       "id": "49dc3d4e9cf1",
@@ -539,12 +466,12 @@
       "categories": [
         "geral"
       ],
-      "score": 34.6
+      "score": 27.0
     },
     {
-      "id": "2c7a1215031e",
+      "id": "1b0633154c27",
       "title": "Jornalista, escritor e ex-vereador de Manaus Gabriel Andrade morre aos 76 anos - G1",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVnBESG1xN1VtY2FVcnFTWWxqeG1HVnlNMDhVQS1vekVONVBuZDZyYV9FVmQ1ZjUxRnItZmh2RFlVRlVMWHBIcXNrZ0lZUzB2YktTWnVOanJRS3YxbGt0NDh0Y0FhNlhIN3ZWZFVmSVU1UnR6MWxIMjMzMFF2OE1JbWY1TENjREdLSkZVWUFlVWU5a0plMmxMaDdWa0lWaXlEWnhESTJlRVpLQWJDWGtHTHEtUkJVSzVWdUhDaU9yX3FtdnFrNXhBY0FYNkVzV1Y40gHfAUFVX3lxTE5LYk41SXJIQzJGSDNIS1hZc3BIQVpIc2hTUHFIMzlWOTdIWTV3RGdvdzdJS19hTlRHaEMwd2h5LUVkNlZxczBRcjJFU2FPYVFXUHZ4cS15M0ZVQmxDLTZEMkRxbWZNNWt3S0xDODFGM2xoR2NlM2ZyQVhRU1QtX3Z5eUZSNmFyTFlqaHJXb0F4QjA4cHQ5VFRmVkFvclFabDVLZnNnZzhPWVFJR2pIOHRYZ0VOTGpJblotNWhzTXM0Q0szYkxJY2w4Wlh1YzA2dC1qZzVHQUduME14Ql83TGs?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVnBESG1xN1VtY2FVcnFTWWxqeG1HVnlNMDhVQS1vekVONVBuZDZyYV9FVmQ1ZjUxRnItZmh2RFlVRlVMWHBIcXNrZ0lZUzB2YktTWnVOanJRS3YxbGt0NDh0Y0FhNlhIN3ZWZFVmSVU1UnR6MWxIMjMzMFF2OE1JbWY1TENjREdLSkZVWUFlVWU5a0plMmxMaDdWa0lWaXlEWnhESTJlRVpLQWJDWGtHTHEtUkJVSzVWdUhDaU9yX3FtdnFrNXhBY0FYNkVzV1Y4?oc=5",
       "source": "\"Amazonas economia OR Manaus OR \"Zona Franca\" OR Parintins\" - Google Notícias",
       "feed_name": "Google News: Amazonas Manaus Zona Franca",
       "description": "Jornalista, escritor e ex-vereador de Manaus Gabriel Andrade morre aos 76 anos &nbsp;&nbsp; G1",
@@ -555,7 +482,23 @@
       "categories": [
         "geral"
       ],
-      "score": 34.5
+      "score": 26.8
+    },
+    {
+      "id": "c3739ee9a61d",
+      "title": "Sargento da PM morre em tentativa de assalto registrada por câmera em Porto Velho; três suspeitos são mortos - G1",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObThyX2pyQ096Ynl1OUNUOW83NjZlNG9SQXZLQkFSaDNNbWxyYXREdTBpMzhrRXF1NEZ0RWthSkhRMEdZNGVlWl9kb3BGcTJEZDJuMDM3MFUyVHJsS19kTl9MUUxZeDhKckVtdFVlRVIzY20tUGdhWmNFanVTWXpVeVlScUYxcXBGeGRwNWpYSk5KLWU0NnozMHlxY3g5WVhIT1M2WWc3VU5vbzMzTDY0MnNOeTJsTW42elJFLTlaVENreF9pZ0lRLWxxMUgzX0pqN2RleEoyQW9nY1ZiY3ozby1qRzNUVDR6dDNFQ21SX1k5Z1JFR0HSAYQCQVVfeXFMTmNiZnNETkxpdEV3ODVIRnRMWVAzR1psdWdmRDNhcEZEeThMRWJvbVZaQTZTTzVSRFQyeUwyLXZZcG9IMEhsN1o1ZlFSZ295Szl2akcxWmZwWndybmZRQm9GM3Z3SnNEV1NWbTlQd2g4THpXYkFXUlZQUHdzSi05azhNMzRwa1ZKZmRLVWkyb2Y4bVk1SGh2ZXh1VVo2RFA5bUJlbmRnc3o1WjJNUUp0MkEteUVmWHpMbTJPekpBVDlncVNyaF9pSFd5aW9lSGJ6cXlRa2hhNUVrNHhJTE5ScVJUTHdkRU5qVFJ2aENhZU5rM0x3djQ2dXhock1YZzhBbTdFNms?oc=5",
+      "source": "\"Rondônia economia OR \"Porto Velho\" OR \"Ji-Paraná\" OR Ariquemes\" - Google Notícias",
+      "feed_name": "Google News: Rondônia economia Porto Velho",
+      "description": "Sargento da PM morre em tentativa de assalto registrada por câmera em Porto Velho; três suspeitos são mortos &nbsp;&nbsp; G1",
+      "pub_date": "2026-12-26T14:50:52+00:00",
+      "states": [
+        "RO"
+      ],
+      "categories": [
+        "geral"
+      ],
+      "score": 26.7
     },
     {
       "id": "59b982eb05c3",
@@ -571,7 +514,23 @@
       "categories": [
         "geral"
       ],
-      "score": 33.9
+      "score": 26.3
+    },
+    {
+      "id": "1df904387485",
+      "title": "Motos respondem por 148 das 197 entradas hospitalares por acidentes de trânsito no Natal em Manaus em 2026 - G1",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSzFXcmpzTUlZSHFwTV84UUFXZjdyUkdvR25YdEdfcEg3Rkh1VVpUcGVRYVRLT3ZTX1YxbENUZDZiejlRTEx4aEg0VVZYZm5OZEwyNzBySUE4Q1Vfai1IaVZBUTlwaVFveUhQUm45Wlo4S3RYZjdvQ3FTdlNhRHBMbkFvckM5VXotMVVad0hzeWw0T0h5VjhFUHo5YXl4dFVULXVDZDJFaDFneXk2SkVpT19RelZmTktRdXBHR1FqcF9rbXZKR0FMbWpnd0pvZWRxdE4yd0hxcF9iYkVuQmtyWDh0QmdzV3JvcDdDRXRPb1dlYTlqMFpR0gGGAkFVX3lxTFA0RmRITXdNN1FGQm9nQWVWalgzWE1kbHoydzl3dk5oUWdqZVlueFFveHB2R2xveWNtTEpGUzBMbVdGWm1iWERSeWlibHZoSmhLQTFJZUcxSnQ3b29mYVBMTmlRVkVsUkRkdWtVZjByYkZQeEFzR0tsNEhYS0hDeW82SjJ6TVJRMlpzOTBxQ0xxMmpHUGRYMXFOdE1PbDJzX205dzgzQjFvYzZrdVFTVUpheTJZeFRNVmVfcjJ6MkhLenU0TUJESW1sV2FEekg4d0tQS2VJcFRsR2VrV1NKdmxwVGhkX2gtaktTRW8xYm1FZTRQRVphLVo0eE5GcktORnh0cERCY1E?oc=5",
+      "source": "\"Amazonas economia OR Manaus OR \"Zona Franca\" OR Parintins\" - Google Notícias",
+      "feed_name": "Google News: Amazonas Manaus Zona Franca",
+      "description": "Motos respondem por 148 das 197 entradas hospitalares por acidentes de trânsito no Natal em Manaus em 2026 &nbsp;&nbsp; G1",
+      "pub_date": "2026-12-26T13:15:16+00:00",
+      "states": [
+        "AM"
+      ],
+      "categories": [
+        "geral"
+      ],
+      "score": 26.2
     },
     {
       "id": "6b037d44046e",
@@ -587,7 +546,23 @@
       "categories": [
         "geral"
       ],
-      "score": 33.6
+      "score": 25.9
+    },
+    {
+      "id": "d67b0c157349",
+      "title": "Ariquemes e Vale do Jamari terão fim de semana de chuva e trovoadas; temperaturas podem chegar a 34°C - Ariquemes Online",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSVBFay1PR1pyNENiVTlXV0U1U0ppenJBdS1xOHVheDkxR0JBZE5WMHF1Y0VRb2ZFV0djZERLM1RNem5CbWxhOGZtVFE2TkFWdEg0YTA0UmRmQ2J0OFNldVpWRDF6eWFsaUxETEIzdlA1aWprdUxsbUtNSDlZT0dpRkpiMzQ0RFJhMjd5azBhZ19jenJaanpmWHUwV1hBSWdpVERvZ3VvMldOVUVHbTVQWTdtMUs1SS1aNXBrdml1cGQyQWRzZ1hzdW5sZmZIZ0x2MmRCVWFlSlRENENTX0g4?oc=5",
+      "source": "\"Rondônia economia OR \"Porto Velho\" OR \"Ji-Paraná\" OR Ariquemes\" - Google Notícias",
+      "feed_name": "Google News: Rondônia economia Porto Velho",
+      "description": "Ariquemes e Vale do Jamari terão fim de semana de chuva e trovoadas; temperaturas podem chegar a 34°C &nbsp;&nbsp; Ariquemes Online",
+      "pub_date": "2026-12-26T11:56:43+00:00",
+      "states": [
+        "RO"
+      ],
+      "categories": [
+        "geral"
+      ],
+      "score": 25.8
     },
     {
       "id": "5c68ce7a164d",
@@ -603,7 +578,23 @@
       "categories": [
         "geral"
       ],
-      "score": 33.2
+      "score": 25.5
+    },
+    {
+      "id": "5d7ddcdd7567",
+      "title": "Chuva forte atinge Manaus neste sábado; Inmet prevê pancadas até a noite - Portal do Holanda",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYnl0dVFGM3hRWHBBNXVsLU1NWGRDMWxiRjFkWmtacXN4M0RxQ052ZmhHdGZPQlZiVUlMYms5My11eXE0WmVsUnlFc1RFM1p6OEdwVGtsdlBwdXhfMm1BRVUxbUdfNlFzeWtyWGI0bm92M2pKaEdmOFViS295SkdYUG5nNkFmWkZ3QkRTWkU5a2IxN1JndFZZRzNpMUJpdGVJMGFwRF9KZm9yUEpGWmVaLUVmcmFGVUdjS2dZYw?oc=5",
+      "source": "\"Amazonas economia OR Manaus OR \"Zona Franca\" OR Parintins\" - Google Notícias",
+      "feed_name": "Google News: Amazonas Manaus Zona Franca",
+      "description": "Chuva forte atinge Manaus neste sábado; Inmet prevê pancadas até a noite &nbsp;&nbsp; Portal do Holanda",
+      "pub_date": "2026-12-26T09:50:00+00:00",
+      "states": [
+        "AM"
+      ],
+      "categories": [
+        "geral"
+      ],
+      "score": 25.2
     },
     {
       "id": "185ab0f9de82",
@@ -619,7 +610,7 @@
       "categories": [
         "geral"
       ],
-      "score": 32.9
+      "score": 25.2
     },
     {
       "id": "557a436d94a1",
@@ -635,7 +626,7 @@
       "categories": [
         "mercado_financeiro"
       ],
-      "score": 32.7
+      "score": 25.0
     },
     {
       "id": "644089999ff9",
@@ -651,55 +642,7 @@
       "categories": [
         "geral"
       ],
-      "score": 31.6
-    },
-    {
-      "id": "8ac3681b3a46",
-      "title": "Estadão: sem IPO, Avenue trabalha para ser 100% do Itaú - Let's Money",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rbFJoRXY2aXEzNVo4X296R21sVEVlMWxNUzFsS3I3T2dxSG5vM3liLVJxaVh6XzZETkEwa1lvQUNzUU1yZVdKYUgwOU5mbDgzQnpmdXoyTVR4ZnJVYVd2SkRsaUdNSmlwNi1sai0xV1l5Ti1qbEpmVVJhOA?oc=5",
-      "source": "\"\"Open Finance\" OR fintech OR \"banco digital\"\" - Google Notícias",
-      "feed_name": "Google News: Open Finance fintechs",
-      "description": "Estadão: sem IPO, Avenue trabalha para ser 100% do Itaú &nbsp;&nbsp; Let's Money",
-      "pub_date": "2026-12-25T13:24:39+00:00",
-      "states": [
-        "PA"
-      ],
-      "categories": [
-        "mercado_financeiro"
-      ],
-      "score": 31.5
-    },
-    {
-      "id": "012032cb933c",
-      "title": "BC decide processo para subir capital do banco do Nubank - Let's Money",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNFVSNE9pa19HOG9fWTdySXZoT2VLVVJDTXJRYlItOUt1Z3V5dTdiVkhIeHBsSUJKYy1hUmdnczhURVdCYmJ5WGctRF9QcHJrckVQejZZUGppaWptTW9zMXA1VDRuRVp0a2Q5UnRNNUFQVkREMS1zUm9kdmtQNEYxNnBFZUJOcGRvb0lOb3lKZTlvUQ?oc=5",
-      "source": "\"Nubank OR \"Banco Inter\" OR \"C6 Bank\"\" - Google Notícias",
-      "feed_name": "Google News: Nubank Inter C6",
-      "description": "BC decide processo para subir capital do banco do Nubank &nbsp;&nbsp; Let's Money",
-      "pub_date": "2026-12-25T13:24:53+00:00",
-      "states": [
-        "PA"
-      ],
-      "categories": [
-        "mercado_financeiro"
-      ],
-      "score": 31.5
-    },
-    {
-      "id": "899698b4a409",
-      "title": "Céu amazônico alterna sol e trovoada neste sábado, com Manaus perto dos 30°C - Portal do Holanda",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcVBzMWZnLUNHeGR1eFBvLVB5VEwxWXFyUkVwNzREeHJBSnlXVmhqMFlIZ2MxTnJkNlRHR2dKb1BuV1c0czFSYWNhb0M1QWhWLWNvUm5UR0c4aVlpZGtHXzl0ajFoUlZZNU1kSE1XMDVKNWd2Y1N3bGRyUGxvRXV2SjlrQ09RMkdDNnhxRk9zSFZYQXU1bm1pbFh0aWJERlZwZjI1VnZQZ0hkekZwZlc4dnJCWjlBTXVtSWNHT2MyRXk?oc=5",
-      "source": "\"Amazonas economia OR Manaus OR \"Zona Franca\" OR Parintins\" - Google Notícias",
-      "feed_name": "Google News: Amazonas Manaus Zona Franca",
-      "description": "Céu amazônico alterna sol e trovoada neste sábado, com Manaus perto dos 30°C &nbsp;&nbsp; Portal do Holanda",
-      "pub_date": "2026-12-26T05:10:00+00:00",
-      "states": [
-        "AM"
-      ],
-      "categories": [
-        "geral"
-      ],
-      "score": 31.4
+      "score": 24.0
     },
     {
       "id": "92d95402ad48",
@@ -715,39 +658,7 @@
       "categories": [
         "geral"
       ],
-      "score": 31.3
-    },
-    {
-      "id": "803de1e19eca",
-      "title": "Sinop: novo endereço da Vila Natalina conquista turistas e transforma Estádio em ponto de encontro das famílias - MT Agora",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY2FlUXR0MGlYUkZ3VVdJdXZ6UHFFaHlOU1B1ZDhkdkZCeEtaenBRRGhFcUt2UnhpeHhjaXdGNlkwV0tRdjhjOWttdlZwRkZfSXFQU2ZaTTRubkFjZnlKSFUwNUJiZEFZRUZlUDBxbnJmaHRZaVQ5OGY1bVpFa0tjRnhjV1owS0pLZW5hd1BBcjI1aVFkOHpXLWgxVUxQRzJhdlBuWUVJYUhIdFFMT0p1dTIxYjBmQ2JXZFNVVnhRTWZiSF9nR3dlX1JlZmNMQ1RQZWdob1JCcUJENFF6RjNSLURR?oc=5",
-      "source": "\"economia Cuiabá OR Sinop OR Rondonópolis OR Sorriso OR \"Lucas do Rio Verde\"\" - Google Notícias",
-      "feed_name": "Google News: economia Cuiabá Sinop Rondonópolis",
-      "description": "Sinop: novo endereço da Vila Natalina conquista turistas e transforma Estádio em ponto de encontro das famílias &nbsp;&nbsp; MT Agora",
-      "pub_date": "2026-12-24T18:22:04+00:00",
-      "states": [
-        "MT"
-      ],
-      "categories": [
-        "geral"
-      ],
-      "score": 30.5
-    },
-    {
-      "id": "6de27c607afc",
-      "title": "Exportação de carne bovina coloca US$ 4,35 bilhões em Mato Grosso - Diario de Cuiabá",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbGNKXzNfMjBSSVpVNTNGaWFIY3RNNloxWGlLa3p4dUVsRmU4UWpYRlh0clptN0VTOWp6MHFjY0g3NzNTNFVLcHduLXViM3l3anBRQzUwNFFOQTc4X2dEOVZQanhqeVFxOWJzc2EySk81NUx0eXBBZkRxV25LRlg4VERpZmFvZUR4dk9ETUNLOEZUN2RWcEx2OEJRblBNbzlacy1DcXBaUDV1Y19odERuckt4RQ?oc=5",
-      "source": "\"pecuária \"Mato Grosso\" OR \"boi gordo\" \"Mato Grosso\"\" - Google Notícias",
-      "feed_name": "Google News: pecuária MT boi gordo",
-      "description": "Exportação de carne bovina coloca US$ 4,35 bilhões em Mato Grosso &nbsp;&nbsp; Diario de Cuiabá",
-      "pub_date": "2026-12-24T18:00:00+00:00",
-      "states": [
-        "MT"
-      ],
-      "categories": [
-        "geral"
-      ],
-      "score": 30.4
+      "score": 23.7
     },
     {
       "id": "e4a849f75f43",
@@ -763,55 +674,7 @@
       "categories": [
         "geral"
       ],
-      "score": 29.8
-    },
-    {
-      "id": "ec4b09534e3c",
-      "title": "Espetáculo Natalino em Porto Velho - G1",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYXl3T0FvUFR0SkhnMmpBd0tXQ1JKNmpSTVZmWmFIOXMyNHhGSDhnMWJoYzFFYVM3d3VValdLdFh3ZVVHSEdFMl9DejFBWVItN0JGS2M3MGxzSTVBbWVxZGtQTWszeHhlcGRtbk40bVNiV2hxMHNBOEtta2QyczNxV2RJdWFvLXotM1ZRZ0xKQktVTHIzUVVWUFhXaUFRWEJjaUg3WW02dnRZcHJXcmZzc0E5ZWdVVXF2QnhMTmowWUfSAc8BQVVfeXFMTkpyM0RwbjVSY2RRRjBKUFRkcHY5clFoZFQ2VEVpRV9sNWVGVUprcnI4VURveDBONlVkWFdIandCNlYyekVKVkljU2JISkR3NHFVeFUyMlh3bTZGZVMtR3UyWXVfOHU3VHZEcEFSb3hSS0FfOWl0c1FSZXBjWXBZUkVnSV9GTllNVDl1UVo2UXBDUldnNk9pN2RGNUNIMmJuYm9MamM1V3ZqYWc3bF9ocmpwQVQxQ2tCT2l5NTdZcW1hY1owMTdyX25MTmVSRXJr?oc=5",
-      "source": "\"Rondônia economia OR \"Porto Velho\" OR \"Ji-Paraná\" OR Ariquemes\" - Google Notícias",
-      "feed_name": "Google News: Rondônia economia Porto Velho",
-      "description": "Espetáculo Natalino em Porto Velho &nbsp;&nbsp; G1",
-      "pub_date": "2026-12-25T20:51:38+00:00",
-      "states": [
-        "RO"
-      ],
-      "categories": [
-        "geral"
-      ],
-      "score": 28.8
-    },
-    {
-      "id": "29c5601664c1",
-      "title": "“Temos uma safra para colher”, secretário destaca meta de recuperar de vicinais - Campo Grande News",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOG8wNGV0VFpyS1RpQzVGaGtPM3E0VW1RSzBtWnNyQWN1Q1pjQ3ZCRGdrckZ5UVVrSmR4U3pqaEtTTWZTNGlybDNjYktxVWl6b0xaRXJPbVhmWXJVOXh6QlFtQnJIQ1NsSzlmamhmNHV1Yk5sOGFrbDFZNW1xY2Nid1JmbWdPWl9zeXB4dWtuVm1SejBLazdTeUJIOWpnVm05U2ZLbkZBOGJxR0dlV05IbXZDWElCTkxaYTh5aQ?oc=5",
-      "source": "\"safra \"Mato Grosso\" OR Imea OR Aprosoja OR \"BR-163\"\" - Google Notícias",
-      "feed_name": "Google News: safra MT Imea Aprosoja",
-      "description": "“Temos uma safra para colher”, secretário destaca meta de recuperar de vicinais &nbsp;&nbsp; Campo Grande News",
-      "pub_date": "2026-12-24T17:11:00+00:00",
-      "states": [
-        "PA"
-      ],
-      "categories": [
-        "territorio_centro_norte"
-      ],
-      "score": 28.1
-    },
-    {
-      "id": "be42a2dd4d2a",
-      "title": "Prefeitura de Manaus mobiliza mais de 500 garis em operação e garante Centro limpo na manhã de Natal - portal do amazonas",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONl8xUFkwU1k4dmw4ajJLdEF5MzFvWE9mVmJmYnplNXYxLWgyMGRFVWRFV1BQSEtUUmRtRVNBamx5MmEzbXR0SlV3N2pReWpxWEVIM2ZQc3pEemQ5dTRCODJDSjFISXpteGg4NkF5UEhyLXpSb2lBem85b2F0WFRESnpRTTF3cFlxYmFLT0trN1hOYVRTMUhtQ1lkMjBJTjU4UGFFUS1fQ1FXb3NISlpmVld3WjM0amtTaGc4TmFZT0ZCZC1Wd1VERHRR?oc=5",
-      "source": "\"Amazonas economia OR Manaus OR \"Zona Franca\" OR Parintins\" - Google Notícias",
-      "feed_name": "Google News: Amazonas Manaus Zona Franca",
-      "description": "Prefeitura de Manaus mobiliza mais de 500 garis em operação e garante Centro limpo na manhã de Natal &nbsp;&nbsp; portal do amazonas",
-      "pub_date": "2026-12-25T18:30:33+00:00",
-      "states": [
-        "AM"
-      ],
-      "categories": [
-        "geral"
-      ],
-      "score": 28.0
+      "score": 22.1
     },
     {
       "id": "b5288ffbb8a9",
@@ -827,212 +690,91 @@
       "categories": [
         "geral"
       ],
-      "score": 27.9
+      "score": 20.2
     },
     {
-      "id": "73727c149a69",
-      "title": "Roteiro a pé pelo Teatro Amazonas mostra a Manaus da borracha - Revista Amazônia",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc2E0UURnYlZxNHlhdGpYaW9WNHFpVGR6TjZvSHRkMFNrOXJGdF9XeVV6cVdjQl9XcWl6aUF5RTdLazNfQkI0MG1oZ05XREl6UVpIS09KTnZfV0RTN0RwUVZxQVNvU2VneHltNEZheVZEdmhuNTRJUzNjNklkNF8xTW11Y0xlNXM?oc=5",
-      "source": "\"Amazonas economia OR Manaus OR \"Zona Franca\" OR Parintins\" - Google Notícias",
-      "feed_name": "Google News: Amazonas Manaus Zona Franca",
-      "description": "Roteiro a pé pelo Teatro Amazonas mostra a Manaus da borracha &nbsp;&nbsp; Revista Amazônia",
-      "pub_date": "2026-12-25T17:30:00+00:00",
-      "states": [
-        "AM"
-      ],
+      "id": "469c2475f5ea",
+      "title": "Justiça muda regras e autoriza Nubank, Itaú, Caixa e BB a bloquear contas de clientes com dívidas - Portal Tempo Novo",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT1FjYkdsZTNqeTZMSGt3N0NSbWY5MTNOazlWT1dqZzltSGNmd2c3T0NDaG0xdnRPT1BvRTZzV0s1TnU2eEI2SVBUbEluVF9Na2N3VkJjRFl5c29kUC1EUmY5UnkwS1pSTzRhYW12NjJzc0wxUUhBaDVvTGNUbzl3MGlMWUVDa25RQllpeWdiemFVemRNR3VEYWtoR05rOHY2dnl4M19XSy1nSHFkQnhj?oc=5",
+      "source": "\"Nubank OR \"Banco Inter\" OR \"C6 Bank\"\" - Google Notícias",
+      "feed_name": "Google News: Nubank Inter C6",
+      "description": "Justiça muda regras e autoriza Nubank, Itaú, Caixa e BB a bloquear contas de clientes com dívidas &nbsp;&nbsp; Portal Tempo Novo",
+      "pub_date": "2026-12-27T17:02:00+00:00",
+      "states": [],
       "categories": [
-        "geral"
+        "mercado_financeiro"
       ],
-      "score": 27.7
+      "score": 19.9
     },
     {
-      "id": "2cca601b3d90",
-      "title": "Joaquin Lucas nasce à 0h08 de Natal e é o primeiro bebê da rede estadual do Amazonas - G1",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdENBT2h1cVdBNmtoZ2ZCZGFvZHcxVHhHcXFfZm5IWWFscTNVQkF5UW5zWlFUX09TRVRITE9VS09DXzQ1NFJIdmpYby12cUtESm9TQmw2QVkyVW1ZRmhLSFFQa2FXRk4xajhEaGNCaXcweHBtNkFnOGotanlzdWVmRXgydFN1Y1pQT25ydThQaTdZdmNmejJWQkx2eXFCdmJ3WEpCQ1FqVFBkSWVKTnVfLUpONHBuUkh4aDNydy1wRmRJNFc4WWN4SUY1dUdYQWJBbncwQ1ZzNC1EUdIB6AFBVV95cUxPMGJxMUxKZDdlZk1OZFd3bnBBbEJVN0NqaEd2YVUxcXJYN2JBd2ZEUzhBa2Fxek1xOHQzVFVCNFJPb1EwLThlekVYb1U1SEpOQW5NYmFqbmxwck9VbHBOVzQzMFhfdHNBQU1iSUtYb0F0WDF6Y3FZLVVBQ1NkMFhjZ2w4OHQzaEE3dXhsOW11cFBXVl9Qc1JQcndLVkZvOTdacUdUWFVtLW9VN1E1R0xGOFo3dmt0Uk5QcF92R1dGZ2hGSF9ySUMyQ0xRRmJKUXFnS2dmZ0x4WTl1NlZMZkRxcG93TkdQcGlS?oc=5",
-      "source": "\"Amazonas economia OR Manaus OR \"Zona Franca\" OR Parintins\" - Google Notícias",
-      "feed_name": "Google News: Amazonas Manaus Zona Franca",
-      "description": "Joaquin Lucas nasce à 0h08 de Natal e é o primeiro bebê da rede estadual do Amazonas &nbsp;&nbsp; G1",
-      "pub_date": "2026-12-25T16:21:53+00:00",
-      "states": [
-        "AM"
-      ],
+      "id": "0c13628d7f65",
+      "title": "Invasor acessa dados do Pix de 530 pessoas com contas do MP-PR - Blog do Esmael",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORGQzb21LU2k1b0U5MlBJR1NYRUNXc2otd1RNcWRoR08wTkttczBtVE1nUjRScEVIQXdleWNYMm0xczd0Z013dTNxVzF4SVdCaTJZc1ZSNjdJQTNVa294ZE43RDVTYndKaUttYWFvdzh4VWhYWFhoRmJRLWNVYjRTRnZsSXpzNkE?oc=5",
+      "source": "\"\"Banco Central\" Pix OR Selic OR crédito\" - Google Notícias",
+      "feed_name": "Google News: Banco Central Pix Selic",
+      "description": "Invasor acessa dados do Pix de 530 pessoas com contas do MP-PR &nbsp;&nbsp; Blog do Esmael",
+      "pub_date": "2026-12-27T12:12:49+00:00",
+      "states": [],
       "categories": [
-        "geral"
+        "mercado_financeiro"
       ],
-      "score": 27.4
+      "score": 18.4
     },
     {
-      "id": "e652ca343205",
-      "title": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil - MT Agora",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcHZHeGhvVUx0Q3RISnpSMUphMDVUSjU4MlFhYVlLUTFBeDdHNURiNE02cFVEYk1XT0NtX1RNUnFuMmtJVE1FSkhBY2RQMHNjdXlieVh6alhoYUhpMTI2TDZBVy1EN05BZXQ5UUtOTzkzZk1hSTI5NWNMS21nekUxemNZSWl5TVJtU2g0WEhFeGJTOVVwaWN1empEOHpDVnc2NTdJYjNYU0FFR2M?oc=5",
-      "source": "\"economia Cuiabá OR Sinop OR Rondonópolis OR Sorriso OR \"Lucas do Rio Verde\"\" - Google Notícias",
-      "feed_name": "Google News: economia Cuiabá Sinop Rondonópolis",
-      "description": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil &nbsp;&nbsp; MT Agora",
-      "pub_date": "2026-12-25T15:59:05+00:00",
-      "states": [
-        "PA"
-      ],
+      "id": "4930ba8a7b06",
+      "title": "CLT: Governo evita inadimplência por falha de empresas - tmc.com.br",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMVpOemVJWmozZ09qWWxMT0stX0daT0M2MGtHSTdodkJjX2hQY2FsZnFzZWY2SXhObnVpc3lMVDQ1ajY0SnZFemZXZUpKODJ2SC1aVEhpaEx6eUVmWUduazlDa3BKLTdqamNad2phd2pkWGVCUkFlNE1XekhyZHFfaUsza1VLRG5xR0lyUm9YZw?oc=5",
+      "source": "\"Febraban OR inadimplência OR \"crédito bancário\"\" - Google Notícias",
+      "feed_name": "Google News: Febraban inadimplência crédito",
+      "description": "CLT: Governo evita inadimplência por falha de empresas &nbsp;&nbsp; tmc.com.br",
+      "pub_date": "2026-12-27T11:53:13+00:00",
+      "states": [],
       "categories": [
-        "geral"
+        "mercado_financeiro"
       ],
-      "score": 27.3
+      "score": 18.3
     },
     {
-      "id": "f8c8833af8e4",
-      "title": "Aeroporto de Manaus projeta 137,7 mil passageiros e impulsiona turismo no Amazonas nas festas - Portal Você Online",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQkYxdzdlWlpyNG4zZGxIRjhvRWY5VkptYS1fOFVBaUppM2lVZlZaeV9za1dUa0tDMk0wbGl2SkhyQzBFN2FqeHFBN3VSbUN5VTkzdjZjcGhaeF9zTWdVQlBtdlNKN0REQ25YZ2s5akdVZDRicFVoRVdvdEsxTkVxZ2VGbTY4aFllTXdxMEFMczVNSzRsT3lFRVNRRVVTdEEyMy01UUxkNHVYOVptWXNQUzg4RWJsUWc?oc=5",
-      "source": "\"Amazonas economia OR Manaus OR \"Zona Franca\" OR Parintins\" - Google Notícias",
-      "feed_name": "Google News: Amazonas Manaus Zona Franca",
-      "description": "Aeroporto de Manaus projeta 137,7 mil passageiros e impulsiona turismo no Amazonas nas festas &nbsp;&nbsp; Portal Você Online",
-      "pub_date": "2026-12-25T14:47:46+00:00",
-      "states": [
-        "AM"
-      ],
+      "id": "46cf6c3b5f15",
+      "title": "Inadimplência recua pelo sexto mês seguido e chega a 17,4% das famílias em SC - Santa Catarina em Pauta",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVnF6S2hiS2lYMzNUblZoMnBMbmpkajlMY3pOUmhVVm51ZjJ5MzhKZUZnRDdlQS11enJYSzRXaUpLN3NSaTVpc3BjYl9qNUJpdjJTeXFDYlBaLXFqMDhzaU1PZUR4LVB5NEVRVUlzTE5zMnczX3VFb3RzZEJOaUVjcjVpZlBUU3BqcDh1c2hwRVdMUnFkWjQ2cUgwc09qT3VfcWdQY2hSRW5nMDM5bGllN0RaMU4xMXBJQ09TU1MwMnU4TnNxWEE?oc=5",
+      "source": "\"Febraban OR inadimplência OR \"crédito bancário\"\" - Google Notícias",
+      "feed_name": "Google News: Febraban inadimplência crédito",
+      "description": "Inadimplência recua pelo sexto mês seguido e chega a 17,4% das famílias em SC &nbsp;&nbsp; Santa Catarina em Pauta",
+      "pub_date": "2026-12-27T10:37:00+00:00",
+      "states": [],
       "categories": [
-        "geral"
+        "mercado_financeiro"
       ],
-      "score": 26.9
+      "score": 17.9
     },
     {
-      "id": "9086b6956eef",
-      "title": "Saiba regras para trocar e devolver compras de Natal em lojas - MT Agora",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLVNHY1hXMFhlS0pjdFZKUXE2bmpoeHA1TDE3Z0k3dl9fTzVnaDVlWVpmMGtiWkJ1a01uVEdfdlFuTzBvRi1oOUlRQlJGVlB2bHgzbXN5a005ZW83NnlwaE1fUDFmeVhjcWc3dW5LeTdhcG51QXZ4NDRVWFJ2RjI4NDAySnRYVVFBQzNFUXgxeFdKdVlsLTVKay1LSHdTdWdJ?oc=5",
-      "source": "\"economia Cuiabá OR Sinop OR Rondonópolis OR Sorriso OR \"Lucas do Rio Verde\"\" - Google Notícias",
-      "feed_name": "Google News: economia Cuiabá Sinop Rondonópolis",
-      "description": "Saiba regras para trocar e devolver compras de Natal em lojas &nbsp;&nbsp; MT Agora",
-      "pub_date": "2026-12-25T13:58:03+00:00",
-      "states": [
-        "PA"
-      ],
+      "id": "48c30d1203df",
+      "title": "Raissa Rossiter | As mulheres entraram no banco. E o crédito? - Poder360",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcFdHdTFNVS1DdTFwTThkV0JlTVBxcUY4WGlaeDBrTFFtS01MX1ktQVZOUWdUdTRON1FBalhsS0pQSUQ5NUdlZ2ZEZXlGRU1mNm5SN1dtT05CTUlnbDFoekt6Qk16cTFQbzl6aUVZbHVPT1NlSWx4TWxVZ3d2TVQ1SUVjNHA?oc=5",
+      "source": "\"\"Banco Central\" Pix OR Selic OR crédito\" - Google Notícias",
+      "feed_name": "Google News: Banco Central Pix Selic",
+      "description": "Raissa Rossiter | As mulheres entraram no banco. E o crédito? &nbsp;&nbsp; Poder360",
+      "pub_date": "2026-12-27T09:03:20+00:00",
+      "states": [],
       "categories": [
-        "geral"
+        "mercado_financeiro"
       ],
-      "score": 26.6
+      "score": 17.4
     },
     {
-      "id": "0133e660fe1f",
-      "title": "Vai pagar IPVA no Amazonas? Veja o que muda nas alíquotas e quem ganha isenção - Portal do Holanda",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWDV2cGdBRlpiREMta3puS0xsR2hLNGszSzdLclIxOFRGZHRDTmtINVQwVERzYnRZU1FCTUc1ZUtPY0Vfb1J0d3lqZkRfRkpuVW5iLWljd2dLYnBiT2o2Nk1MOGVMMVRVOFR3N29TZXVhMzJfZmpNMlB4Q2JWT1hNbG92eDFLWUU4SXdDRUVaZTVLaGNNbjVxNlFWOWR6SnpHenhZVWxXeFo0bWZIbzk5SUt5VWhFUWJUd1ozYXBkV0ZqN1M4?oc=5",
-      "source": "\"Amazonas economia OR Manaus OR \"Zona Franca\" OR Parintins\" - Google Notícias",
-      "feed_name": "Google News: Amazonas Manaus Zona Franca",
-      "description": "Vai pagar IPVA no Amazonas? Veja o que muda nas alíquotas e quem ganha isenção &nbsp;&nbsp; Portal do Holanda",
-      "pub_date": "2026-12-25T13:49:00+00:00",
-      "states": [
-        "AM"
-      ],
-      "categories": [
-        "geral"
-      ],
-      "score": 26.6
-    },
-    {
-      "id": "cfd05ddf9696",
-      "title": "Grupo Marex fecha acordo para comprar corretora Nova Futura - Let's Money",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kM0RyT3dBSkhYTXFCN2FEZ2tkZUxtdmxzQ3VGYTd1ZEFmWGNDXzFqWjBNSTRqalBxcGZEbzBvbHJyWmhJUC1XUGxRdkQyWm0wY0owVDFsSTY1b0FOYTBLR1BqTlVsenJYQmMtTTRRbHBYd05KeDln?oc=5",
-      "source": "\"\"Open Finance\" OR fintech OR \"banco digital\"\" - Google Notícias",
-      "feed_name": "Google News: Open Finance fintechs",
-      "description": "Grupo Marex fecha acordo para comprar corretora Nova Futura &nbsp;&nbsp; Let's Money",
-      "pub_date": "2026-12-25T13:24:46+00:00",
-      "states": [
-        "PA"
-      ],
-      "categories": [
-        "geral"
-      ],
-      "score": 26.5
-    },
-    {
-      "id": "91b35e86dd1f",
-      "title": "Estudantes da rede pública criam jogo que une educação financeira, robótica e cultura amazônica - Agência Pará de Notícias",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd0JGS3d3YVVSMVZJU0hXOC1jME5uSHZMTmtlbnl2UDE4aEJEQldwMFFtWEQ1N0RURlhnNENoeXd0SVpzNGItUW9WSXFNeFN3b2NEVmVmdWpyWFMzQ19SSU45TldSTzI0dFV6WHRnbDNaaTMwZEk2X0tEYkFpS2JzbWxONnhOQUx6MWpGUEhLNVBRcEstcWR1eXVHdVZWd1dISTkyWjV5aGU2TE5sTHVCQW9pbmhJckZEeV9HMDB5UmhlWUw4NmdTZ1JZOTV6OEZP?oc=5",
-      "source": "\"\"educação financeira\" OR \"geração z dinheiro\"\" - Google Notícias",
-      "feed_name": "Google News: educação financeira",
-      "description": "Estudantes da rede pública criam jogo que une educação financeira, robótica e cultura amazônica &nbsp;&nbsp; Agência Pará de Notícias",
-      "pub_date": "2026-12-25T03:58:16+00:00",
-      "states": [
-        "PA"
-      ],
+      "id": "c635809ae422",
+      "title": "Ataque hacker com inteligência artificial atinge mais de 50 empresas chinesas - Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQmlmVmplU1A3akg4aHphU1RCQ3Z0bF9QTS1CSlN2NEhjMHZfeS02MVBvUkhrU1RZZU1MSGxBVlE1VGllS3YzOHBCSGZsTTUwZVhOaFByNHRxWEplQi0xcUNZLU9Bc2ZYaHhDaTJYY3J5NW95UndDeW85ODcxTEFkc3JrQlhmSVczZWZUV2VPUDhDZw?oc=5",
+      "source": "\"\"inteligência artificial\" banco OR fintech OR financeiro\" - Google Notícias",
+      "feed_name": "Google News: IA e bancos finanças",
+      "description": "Ataque hacker com inteligência artificial atinge mais de 50 empresas chinesas &nbsp;&nbsp; Pasquale Pillitteri",
+      "pub_date": "2026-12-27T15:05:09+00:00",
+      "states": [],
       "categories": [
         "trends_comportamento"
       ],
-      "score": 26.5
-    },
-    {
-      "id": "929f160e169d",
-      "title": "Espetáculo ‘Um Sonho de Natal’ com entrada gratuita em cinco locais de Manaus segue até 27 de dezembro - G1",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPMUUzbFZvcXF4ZWJlY2ZsTTg1SDIyWmdpcUJoQ1BGckJhU2xiOC05TTBWVGFfZnpGV0swRHdmemJfOGtJdERNYmdUd3JKUHhfZEJMTTkzSW4xQUktMnhRX1ZvcHVBWmVvejhDa0ltWnpkVENHUjJ4MWUtZ09NekdpaloweUw5Z1ktaE4yTHg3aUhPMmxMM0k1R0lqampDYlpKT0VoQnpyYXRyYUl2SkJBSmEydGM2R2Y5WWgtN00zWlEyTXdMVGYyWFVBSEhneU9fUlpBd2tIVFc1ZE1xSXVpMHVrX1pXcGxpZDl3ZXhGTENBRzhqZUxHMFNMU1BsUXdTTlHSAZACQVVfeXFMTllKenU3V2pJVWxpRFBmXzVlU3FPRW1Rc1RTWUlTTHJVRndabTVVWmZwSlF6ZjdlcHFwWFpHc01zLW83WnFoMW9IeXBmeXRsbXFEeFdld05hSTRuMFJGbDFPbEZKQUxCNG5hWDlYRGUyZFhISlV2MjB4N0UyUzROQ2ZVdkpDeW9YenlGWXZES05zaWlQdHNXUTRjWDNjbG15ajJ1Z0NfZDVNVkExV0J3dUc0NGRjS24yNVYyd0U4YktfcmZ2S2xqVUVTT3pkX3pnZ3c0TEdocExTeFFiMm1GdjYyOVJXcjB0R19fXzk2eFNxTVBFdktveGdEYXM1M1FLeHJPTk5OaG9HT0stLVpoNXk?oc=5",
-      "source": "\"Amazonas economia OR Manaus OR \"Zona Franca\" OR Parintins\" - Google Notícias",
-      "feed_name": "Google News: Amazonas Manaus Zona Franca",
-      "description": "Espetáculo ‘Um Sonho de Natal’ com entrada gratuita em cinco locais de Manaus segue até 27 de dezembro &nbsp;&nbsp; G1",
-      "pub_date": "2026-12-25T12:53:34+00:00",
-      "states": [
-        "AM"
-      ],
-      "categories": [
-        "geral"
-      ],
-      "score": 26.3
-    },
-    {
-      "id": "5c745d3a8517",
-      "title": "Umidade ameniza calor em Rio Branco e Cruzeiro do Sul, no Acre - Acre Agora",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb1JjckktVVhtNjNKeXdQTGI5Y3V2R21fRnlHU3paYXU1V081a0FOYV8ybXNZOWpadFVxUnFwWHVWekJfbmNkOW1XZUFnWlBlck5yaFZ6RWV4dXNUZ0FXXzhCdmtvb2J3eGdMWG8zbm1Pb3UxbWJxWFM5VVpkaWxOX3ZrTWpGckhL0gGIAUFVX3lxTE5vUmNySS1VWG02M0p5d1BMYjljdXZHbV9GeUdTelphdTVXTzVrQU5hXzJtc1k5alp0VXFScXBYdVZ6Ql9uY2Q5bVdlQWdaUGVyTnJoVnpFZXh1c1RnQVdfOEJ2a29vYnd4Z0xYbzNubU9vdTFtYnFYUzlVWmRpbE5fdmtNakZySEs?oc=5",
-      "source": "\"Acre economia OR \"Rio Branco\" economia OR Acre agro\" - Google Notícias",
-      "feed_name": "Google News: Acre economia Rio Branco",
-      "description": "Umidade ameniza calor em Rio Branco e Cruzeiro do Sul, no Acre &nbsp;&nbsp; Acre Agora",
-      "pub_date": "2026-12-25T11:14:30+00:00",
-      "states": [
-        "AC"
-      ],
-      "categories": [
-        "geral"
-      ],
-      "score": 25.8
-    },
-    {
-      "id": "824747a6b66f",
-      "title": "FFW Brasil Fashion Awards anuncia 2ª edição com patrocínio do C6 Bank - Propmark",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMVJHdmNpaWVYNnVpeVdFaDE2VzRMMlU2azNOVFhsdjZaYy1mOHloWVprNlY5MjY0Ylc0NWljdmE3TC1haVZmckRlY2M5T0ozc1I2V2FHOVh6UHZUM2J3VkFST3BPRVZTcmlmRzFhY2xMM3JPYVJJUml5Nk1fUVo3SDNwZExySVg5UWExOTNvRHVsa01GTmNfVGd2VWJKYWtIXy14WWpUaHFkZw?oc=5",
-      "source": "\"Nubank OR \"Banco Inter\" OR \"C6 Bank\"\" - Google Notícias",
-      "feed_name": "Google News: Nubank Inter C6",
-      "description": "FFW Brasil Fashion Awards anuncia 2ª edição com patrocínio do C6 Bank &nbsp;&nbsp; Propmark",
-      "pub_date": "2026-12-24T17:49:00+00:00",
-      "states": [],
-      "categories": [
-        "mercado_financeiro",
-        "comunicacao_marketing"
-      ],
-      "score": 25.3
-    },
-    {
-      "id": "a8c80f755da1",
-      "title": "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5 - MT Agora",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVi1iZ25LbDhUV24zZXFhMk05TlpDSDA1TWo5d2VTeUdzVEhMUy1DcTZZWGN0aVFGWHpNLVU1bUFoeTJLVHJaUFJhWmNUMnJPbEZnbE5BSWIwNXlRbVZIRXJNZE8wS3ZlajZXNHJESnRjRHJtQVhwNkItWXI0LUtJQU55S09HTWNvU3BuVS1Vb2RVS0NnRWJ4ZXlrZDNHbW1LSHFrTkF3OE94QQ?oc=5",
-      "source": "\"economia Cuiabá OR Sinop OR Rondonópolis OR Sorriso OR \"Lucas do Rio Verde\"\" - Google Notícias",
-      "feed_name": "Google News: economia Cuiabá Sinop Rondonópolis",
-      "description": "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5 &nbsp;&nbsp; MT Agora",
-      "pub_date": "2026-12-26T15:30:05+00:00",
-      "states": [],
-      "categories": [
-        "cooperativismo"
-      ],
-      "score": 24.6
-    },
-    {
-      "id": "65b4542dd8b5",
-      "title": "O que fazer no Natal em Manaus? Veja opções de passeio e locais abertos nesta sexta-feira - G1",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTWcyWjRSUnVIOG12bFlUdktlWjA5bl9xZjhvNW5Oc2lzX2VnQXlLRGpXTTEyUEZkTTB2U0xDVjNNdDBLVjNqMEdzRjNFeHM3by1DRUhtN0VIRkhwWEJkaENTc0lfcE5xcTlneThqQXVxbUpPQWxPWUd4OHRISy1wd2lFb3R6M0owbkdvNUpWeVVOMWw3c1FEWGR2S3lWLUt3anZaRFpFUC1BN2Y5OE0zNEVKdzVDbzlMODRYMTJ0OWlxVEpmNWM3U0p2akpsaC1lSl9pRzcydUdhbE81LVpOWXpEREFWbFpyTTJv0gH6AUFVX3lxTE0tX25QNnl3R19MUXZnZ1ByYnlETkRfeVQ1cEdwRDNxNEo0ejhCcU5ZQ1pJTkxqMmhzQ0k1NmxBVEFSSFlkMzZ1RW03cFFGTHNyaFAxMTVKc1NkcVQzcVNEMGZBQkhxLXVoX1Nza1J4ZWU3Mk1lRjJEcWVtb1EwZzNUb2lSUXp0TEY4WEFLdHZjS1dvVDhZWFNsd3RwSzhuaFhsMjUtZE8xd2dKSGVPdHhELWZJakZaZVVOTE5FVmZ2Z3MtcUx1U3hIWklWVkM4azN1ZnJZU1p4WVRWTFpRMTd4NUJRV29uWFFwNFhjVU1TYU1aN0dEYVFrbHc?oc=5",
-      "source": "\"Amazonas economia OR Manaus OR \"Zona Franca\" OR Parintins\" - Google Notícias",
-      "feed_name": "Google News: Amazonas Manaus Zona Franca",
-      "description": "O que fazer no Natal em Manaus? Veja opções de passeio e locais abertos nesta sexta-feira &nbsp;&nbsp; G1",
-      "pub_date": "2026-12-25T07:00:00+00:00",
-      "states": [
-        "AM"
-      ],
-      "categories": [
-        "geral"
-      ],
-      "score": 24.4
+      "score": 17.3
     },
     {
       "id": "718a4133effe",
@@ -1048,87 +790,77 @@
       "categories": [
         "geral"
       ],
-      "score": 23.9
+      "score": 16.3
     },
     {
-      "id": "6f1df13e9bd6",
-      "title": "Vai faltar luz amanhã: ruas do Aleixo, Japiim e outros bairros de Manaus ficam até 10 horas sem energia neste sábado (26) - Portal do Holanda",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQcjhRQmgwaWFtLWtxV3F6bFA3MnpwT1dNci1kQm16ZDdSOWpOR0lRMXppdlZGQlRuZ24wTEVwYnNRWTdCN2FCWFdvS3VBejFYMU10ajg3RzA3eTJ0NGQxVFRaWkFDb3pwNnJ3Z3BEUmdoVjRvclhlY0hQQnAyQms0YVdyWTV2SHI3XzN4M3JzUVVLdVNqcVRvcXRzY3BBNlVPZVppNERKS3hxSC02Z1hBdWZURlozYnJ0ODM2bHZ3M09CWWtTWGZTdF94c1NNaE5aeXE1ZEVld0xsUWxmQlY1aG1rWTVucUt6WVhpSW1EeFM2SGJZelRXWl9B?oc=5",
-      "source": "\"Amazonas economia OR Manaus OR \"Zona Franca\" OR Parintins\" - Google Notícias",
-      "feed_name": "Google News: Amazonas Manaus Zona Franca",
-      "description": "Vai faltar luz amanhã: ruas do Aleixo, Japiim e outros bairros de Manaus ficam até 10 horas sem energia neste sábado (26) &nbsp;&nbsp; Portal do Holanda",
-      "pub_date": "2026-12-25T05:03:00+00:00",
-      "states": [
-        "AM"
+      "id": "bdad166a3100",
+      "title": "Cobra de miriti: o pano escondido que faz o brinquedo de Abaetetuba colear no Círio de Nazaré - Revista Amazônia",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLTFJLUs1WFhmWGdSWGtMbG1rYWQ2YmlPTHlleUI4dW1pQnBBNFQ4S01XRXV5Ty1INm1HdVZFZ1FiZFZ0cmQ2N0huSmVkUDRXYlk5YlJMVUZ0RDlXWWVLbnhUd1pjZ05hb3hac1VYSTdCdUZxWmdFOXNGWUxWY3NrN1dxa08?oc=5",
+      "source": "\"\"Círio de Nazaré\" OR \"Festival de Parintins\"\" - Google Notícias",
+      "feed_name": "Google News: Círio de Nazaré Festival de Parintins",
+      "description": "Cobra de miriti: o pano escondido que faz o brinquedo de Abaetetuba colear no Círio de Nazaré &nbsp;&nbsp; Revista Amazônia",
+      "pub_date": "2026-12-26T19:00:00+00:00",
+      "states": [],
+      "categories": [
+        "territorio_centro_norte"
       ],
+      "score": 16.0
+    },
+    {
+      "id": "5c15d39c86f6",
+      "title": "Inadimplência fiscal no agro pode tornar-se crime - AgroRevenda",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbzJJYk5yY2t5ZnVQVVpoY1AxaEJCTXllUzFHaWVqRzBZdktPdFctRkxqb182SUFhc1ZOblVsZUFnTjRwZUNqT08zWndkck44UGRMc3JJWDN3cktHMkV0VkpBUGhPNEdDX3JIU2NMUmtfbVZmeWtlbjVTZ29hU3NvUjk3czdQMEliaUNnX3VTQ3hOdw?oc=5",
+      "source": "\"Febraban OR inadimplência OR \"crédito bancário\"\" - Google Notícias",
+      "feed_name": "Google News: Febraban inadimplência crédito",
+      "description": "Inadimplência fiscal no agro pode tornar-se crime &nbsp;&nbsp; AgroRevenda",
+      "pub_date": "2026-12-27T02:40:59+00:00",
+      "states": [],
+      "categories": [
+        "mercado_financeiro"
+      ],
+      "score": 15.4
+    },
+    {
+      "id": "a73b1efb6f54",
+      "title": "Crédito no Brasil deve crescer 1% em novembro, mas ritmo de expansão continua desacelerando - Times Brasil | CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb2VhbFRvYUh0RHFjZmFmYWFBQmQ1UkYtd1JYeFdIRmp5TVNGaWQxQWY5RFpLdzZTUE9vMDlTbm0wM0huc2VGUTlVNDZZd0V1VUR3MGEzU2w0eXhSU0NwZm02TkgyRnA2UVFXM2hkVnJtR3VleUY0dkR0N1RfQmRxV3NpWXlZWk16LWc?oc=5",
+      "source": "\"Febraban OR inadimplência OR \"crédito bancário\"\" - Google Notícias",
+      "feed_name": "Google News: Febraban inadimplência crédito",
+      "description": "Crédito no Brasil deve crescer 1% em novembro, mas ritmo de expansão continua desacelerando &nbsp;&nbsp; Times Brasil | CNBC",
+      "pub_date": "2026-12-26T20:15:00+00:00",
+      "states": [],
+      "categories": [
+        "mercado_financeiro"
+      ],
+      "score": 13.4
+    },
+    {
+      "id": "7fb53b724677",
+      "title": "Paulo Coelho Machado, especialista em boi, neto do maior criador de cavalo - Campo Grande News",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZzU4U2R6dFhwTm1pTmJPeXVjNDdtV1huZThuT1d5TzdwRTF0SkpzTjl6dzVsMGp6NTZZU0FkN05WN0h1ejF2SjB6SHlGTlFUN010WjlzZ3Fadko5d1pFUXZZbS0yQkt0LWFJdXJqTEhqVWRpWk1maHo5RzZvU3RxZ1MybTR1ZkY1R3dNMW03WjdGZ2lCSnZFUHl5TXJ5cXRiSnNDNm1UXzYtakNpRllIQ2psZmdLLWFGSlBsOEJZSmVTamQxZ3c?oc=5",
+      "source": "\"pecuária \"Mato Grosso\" OR \"boi gordo\" \"Mato Grosso\"\" - Google Notícias",
+      "feed_name": "Google News: pecuária MT boi gordo",
+      "description": "Paulo Coelho Machado, especialista em boi, neto do maior criador de cavalo &nbsp;&nbsp; Campo Grande News",
+      "pub_date": "2026-12-27T11:00:00+00:00",
+      "states": [],
       "categories": [
         "geral"
       ],
-      "score": 23.8
+      "score": 13.0
     },
     {
-      "id": "d39560157ecc",
-      "title": "Prefeitura oferece ônibus gratuitos para o Natal Iluminado nesta quarta e quinta-feira - MT Agora",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeWlYYWlpT2pmXy1MbFFXaXhjQVVLTVNINTVPdjB0VEJzN2xHRVlad1R2RkY2TFNqaDQwWEY3bnZ0TUdVSTJETkVmOGZIUDhReEJDNXdfQjBiU2F6NWlzbm9YWWhCX0lkRnZRRUtiVV8wYl9tSFpPWWwtLVhHMDd0WWRYWGFERjJyN2JYTy0teXk4em83ODljUnNTQWUxMHZnR0dQSEJHeWNreXdyXzRQalJiekJ5bGdVbmtuNExlRE5hZw?oc=5",
-      "source": "\"economia Cuiabá OR Sinop OR Rondonópolis OR Sorriso OR \"Lucas do Rio Verde\"\" - Google Notícias",
-      "feed_name": "Google News: economia Cuiabá Sinop Rondonópolis",
-      "description": "Prefeitura oferece ônibus gratuitos para o Natal Iluminado nesta quarta e quinta-feira &nbsp;&nbsp; MT Agora",
-      "pub_date": "2026-12-24T21:40:24+00:00",
-      "states": [
-        "PA"
-      ],
+      "id": "94f74b8c168f",
+      "title": "Senac-DF oferece curso de Educação Financeira - Tudo ok Notícias",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdDVRVDRSQVk5aWdNNHZKcm5heElBdmlxcjYzNnYzT2pxSUpJdllOVVowWDJ0YXR6eE5OSjc2TnhSakRMVHZmMVlwRUQ5WnNqekw1TXQ0T1Y3bWQ0aEN0bVZWNTgzOFhMcDlwemtLUTlfTldtUHEzWG9NUlZvMlNpX1Fqb192RzVoWmc3aE9ST2NRX2l0a2ZpSw?oc=5",
+      "source": "\"\"educação financeira\" OR \"geração z dinheiro\"\" - Google Notícias",
+      "feed_name": "Google News: educação financeira",
+      "description": "Senac-DF oferece curso de Educação Financeira &nbsp;&nbsp; Tudo ok Notícias",
+      "pub_date": "2026-12-27T01:02:38+00:00",
+      "states": [],
       "categories": [
-        "geral"
+        "trends_comportamento"
       ],
-      "score": 21.5
-    },
-    {
-      "id": "0d41ef60929a",
-      "title": "Fumaça encobre municípios do leste do AM e deixa qualidade do ar péssima em Parintins - G1",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMXo3WjFWcFU1ekdIMHVFM2pneGZHZEJIWkp1S21QREJMT0ZCdlFuZ3F3RzloWi1jX01adl83UjQwTThZZk00bk52QlUzLXVYUlJnUnlsOUpHeWRmQW5KZk1Gc08tMGM2TE1CczY3bVlGRGVlTXB0N2RfcVpJVC15ZjFnQnVMVUZCMUtYWEJYY2p2Q0NoVEZSa0JtU0tjM3NFT25lbWJ0THl0MGxpOTlSSGVwUkpoS2JoaGNiZUF5YTZUeEgzNl9weDZtVHp1aW0ybUpWMURJTlRuX2PSAeoBQVVfeXFMTkdTMXhrdWEwRmRtX3VyOGtKOURRbkhkRzk1Y25WNk9pNGtjaWhsbV9IRk9yTUNJQmFOc05FdHloeDNZdjBlMFV3MFZ1NVZ6OUw1c1NaLTVlaVdreXh6anRRdzhURGtGTlV4dFo5cEpFMm1LUktwRW44QmNhbkQ5a2t6ekdnZV96SEdFVGh3S29DU2FtQjdqR2MxcTV5RlJSYmJwXzhvdFBLRmNVUWRWb1BFWEF5S2pnZ00wb2dBaTJKY25HNVV2WVFfT0xCaVlzd21zTlFIUGp4MkdXYzBKOUhVQXJQTkF4N0R3?oc=5",
-      "source": "\"Amazonas economia OR Manaus OR \"Zona Franca\" OR Parintins\" - Google Notícias",
-      "feed_name": "Google News: Amazonas Manaus Zona Franca",
-      "description": "Fumaça encobre municípios do leste do AM e deixa qualidade do ar péssima em Parintins &nbsp;&nbsp; G1",
-      "pub_date": "2026-12-24T19:18:51+00:00",
-      "states": [
-        "AM"
-      ],
-      "categories": [
-        "geral"
-      ],
-      "score": 20.8
-    },
-    {
-      "id": "c0b4d6181bab",
-      "title": "Abastecimento de água em Manaus deve ser normalizado até as 10h do Natal - Rede Onda Digital",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03SFhabkliRHQ0Q3IyX2JyVHZsZGRqN0Y0ell3NUh0Qzl4ZDVsejlFbER6T1VUUTRQUF9jaUFzRlBpVU85ZW5FSlVuVmNxN09Mai1FTDlLdXJlMFU4QVFqSGtPbVJzQ2NROTJ6OUVNTzVvcFFENjlB?oc=5",
-      "source": "\"Amazonas economia OR Manaus OR \"Zona Franca\" OR Parintins\" - Google Notícias",
-      "feed_name": "Google News: Amazonas Manaus Zona Franca",
-      "description": "Abastecimento de água em Manaus deve ser normalizado até as 10h do Natal &nbsp;&nbsp; Rede Onda Digital",
-      "pub_date": "2026-12-24T18:29:00+00:00",
-      "states": [
-        "AM"
-      ],
-      "categories": [
-        "geral"
-      ],
-      "score": 20.5
-    },
-    {
-      "id": "337a04c549c9",
-      "title": "Pane elétrica interrompe fornecimento de água em Manaus - amazonas atual",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSGIzaDU4SU8xWnFPb21rQURSMGZlQVZZdWlxU2JLMnpyTGpxU0hSWDBWdW5Fb0VHZVpqcTJpbk9EMHVTN2ZoRUxOSGRvOGNiay1aMnIwME82UWRadWRQVDYwdnRmQ1I0ZUV1S2R4X1phV0ZUTlV5YWFoWEtOU2ZyXzNvVTAwRkxjdVlVaUJR?oc=5",
-      "source": "\"Amazonas economia OR Manaus OR \"Zona Franca\" OR Parintins\" - Google Notícias",
-      "feed_name": "Google News: Amazonas Manaus Zona Franca",
-      "description": "Pane elétrica interrompe fornecimento de água em Manaus &nbsp;&nbsp; amazonas atual",
-      "pub_date": "2026-12-24T16:51:44+00:00",
-      "states": [
-        "AM"
-      ],
-      "categories": [
-        "geral"
-      ],
-      "score": 20.0
+      "score": 12.9
     },
     {
       "id": "098381e45a16",
@@ -1142,22 +874,7 @@
       "categories": [
         "mercado_financeiro"
       ],
-      "score": 19.8
-    },
-    {
-      "id": "2ee2b8c1aace",
-      "title": "Com virada do ciclo do boi, soja 2026/27 tem novo cenário em MS - Midiamax",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM29KenJ3ZTBkSzc0cWR5MDFlV0VnajdCamtTN0dscW9mX1BTd095YkxjbUtiQzVNaUNlZ193eW9zTmktcjVlYkNzcFBQaWdZU1lRWGlVeGxDSFp2R3BpZDJ4cGxlamtMN01UQ1cySklHQjJrdzdENzNpLWtlYno5V1RHV1hsT19ZMi1MekZ1LV8tOU5nQWdtMkF3RlF6MHdyYVk0?oc=5",
-      "source": "\"agronegócio \"Mato Grosso\" soja OR milho OR algodão\" - Google Notícias",
-      "feed_name": "Google News: agronegócio Mato Grosso",
-      "description": "Com virada do ciclo do boi, soja 2026/27 tem novo cenário em MS &nbsp;&nbsp; Midiamax",
-      "pub_date": "2026-12-25T12:36:00+00:00",
-      "states": [],
-      "categories": [
-        "comunicacao_marketing",
-        "territorio_centro_norte"
-      ],
-      "score": 19.2
+      "score": 12.1
     },
     {
       "id": "0c4d2e317723",
@@ -1171,7 +888,7 @@
       "categories": [
         "mercado_financeiro"
       ],
-      "score": 17.6
+      "score": 9.9
     },
     {
       "id": "af879878bfb9",
@@ -1185,7 +902,7 @@
       "categories": [
         "mercado_financeiro"
       ],
-      "score": 17.4
+      "score": 9.7
     },
     {
       "id": "77a073639254",
@@ -1200,21 +917,7 @@
         "mercado_financeiro",
         "trends_comportamento"
       ],
-      "score": 16.9
-    },
-    {
-      "id": "38dac4b86c9c",
-      "title": "Banco Central comunica exposição de dados de mais de 471 mil chaves Pix de clientes da Neon - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOGlVUGhMRTRmZ0JIOWN4allMbGlheWVYM0YtVklVMWpTT3RwcC1iVFd4ZXB2N3B6NEJQYS1Wdmo3V0pMUHpYZEtfdkF2NlgtNnVBaDFLVlRBRE9oTEVXZmVwSFJZMkxIZFBGOERvdEI2a01OU0t3cksxV2pfS2NtNFA0QlIyNkFrekc4cDhvTHBVLWJQSUFOanY3SHpReUNoekM4UVZaOVZTX0hLbUp6MmwxbmRxc3lIYkd5UXNzSm9CQQ?oc=5",
-      "source": "\"\"Banco Central\" Pix OR Selic OR crédito\" - Google Notícias",
-      "feed_name": "Google News: Banco Central Pix Selic",
-      "description": "Banco Central comunica exposição de dados de mais de 471 mil chaves Pix de clientes da Neon &nbsp;&nbsp; radioeducadoramg.com.br",
-      "pub_date": "2026-12-26T06:23:22+00:00",
-      "states": [],
-      "categories": [
-        "mercado_financeiro"
-      ],
-      "score": 16.8
+      "score": 9.2
     },
     {
       "id": "67abdb90d17b",
@@ -1228,7 +931,7 @@
       "categories": [
         "trends_comportamento"
       ],
-      "score": 16.2
+      "score": 8.5
     },
     {
       "id": "e2c1b7ac10ba",
@@ -1242,77 +945,7 @@
       "categories": [
         "mercado_financeiro"
       ],
-      "score": 14.5
-    },
-    {
-      "id": "1312df67d623",
-      "title": "Usina de etanol de milho terá investimento de R$ 1,6 bilhão e vai gerar 305 empregos em MT - Olhar Direto",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMncwTGdEaF9SbkxjcURNemJKMk8zVUdoLU1iSU5zakhFVGV3MDNtZ05LMFk0QXRXWGplMGtrS1MzdC1JOXNtREp4R2YtV0lYbTN3WF9SYnYzWm5jS3d0M1NKNEhBeVJlX1V1WUxLanlfMDhaWTZvemZFWkUxUkdGOTZ3NVJOUVNlMml3QU0xRkhpNXlHNW1YVzVBNFNoWG45QzdCTGM5UG1KLU1hR2tzemdlU253WEl1MVpjRHhkVEE5bWNPWnVBcFdUX01IRTV4RDUyZ05FaHVBSUpY?oc=5",
-      "source": "\"agronegócio \"Mato Grosso\" soja OR milho OR algodão\" - Google Notícias",
-      "feed_name": "Google News: agronegócio Mato Grosso",
-      "description": "Usina de etanol de milho terá investimento de R$ 1,6 bilhão e vai gerar 305 empregos em MT &nbsp;&nbsp; Olhar Direto",
-      "pub_date": "2026-12-25T13:16:00+00:00",
-      "states": [],
-      "categories": [
-        "territorio_centro_norte"
-      ],
-      "score": 14.4
-    },
-    {
-      "id": "f68263ca7fc2",
-      "title": "Justiça manda restabelecer energia a consumidores no Rio - MT Agora",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNVAxLXpRVG92VU1Kd3pnV0xFa3l4VkN5ako3RWpGVW13QmlVSDYtVVQzb1BZQXZvVHVlN2t0bjBWemwyYWxMRG1Ibm9BRm9GeTdnTVpzVEd2YmY5VVFCTUpOWU5USnE5U3Q4WDlhYXZDdEdFUHVfMDdfaV9TSm1rYU15ZFNmVEphR1k5VFo4eUJJbnhNdW00MUpn?oc=5",
-      "source": "\"economia Cuiabá OR Sinop OR Rondonópolis OR Sorriso OR \"Lucas do Rio Verde\"\" - Google Notícias",
-      "feed_name": "Google News: economia Cuiabá Sinop Rondonópolis",
-      "description": "Justiça manda restabelecer energia a consumidores no Rio &nbsp;&nbsp; MT Agora",
-      "pub_date": "2026-12-26T13:41:04+00:00",
-      "states": [],
-      "categories": [
-        "geral"
-      ],
-      "score": 14.0
-    },
-    {
-      "id": "69ae9fa9286f",
-      "title": "Capital paulista tem Natal mais quente desde 1943 - MT Agora",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUnRLUmJOUnRhRXowbGhoUFZvb2lRZVdESjAzWTNtNzJBYTB6dWJvUjBfRjQxWjQwdVloRHZWbWhTcGRhZlZ5UVJnNThVOFZTVGlDQXE0THBtc1BjekF1LW9tOHhqeEZJZU5Valo3OUk3ZllvemdGS3laVGpPaXIzRTNudFdiWENpWUI2Mm5fYUw?oc=5",
-      "source": "\"economia Cuiabá OR Sinop OR Rondonópolis OR Sorriso OR \"Lucas do Rio Verde\"\" - Google Notícias",
-      "feed_name": "Google News: economia Cuiabá Sinop Rondonópolis",
-      "description": "Capital paulista tem Natal mais quente desde 1943 &nbsp;&nbsp; MT Agora",
-      "pub_date": "2026-12-26T12:57:06+00:00",
-      "states": [],
-      "categories": [
-        "geral"
-      ],
-      "score": 13.8
-    },
-    {
-      "id": "d8407ce2f8d3",
-      "title": "Incêndio atinge três salas de escritório em Carambeí; imagens revelam destruição - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdjlVa3B0ZjZVVE1KOTlCUDl5RmFsMTV3cFhTUkdRU0R1Ukp1MDI1Y2dTbTRKd2tkZURINmpTMUV1eDV1WFRxRms3b05oQ1RjTVFCdzh2ZWFiUlFiLVczNm5lRkpvWDZRSURJZDdqa3hnYlprbmJ5TFFTZHJaUEh2d0JKVF9RMEwzT3BDLUlqb2hHS19SQ2J0OXJyMlFMSDdXSGYtbDhvXzBWTFpaUTg4OUxuSkNTd2hzbFJV0gHDAUFVX3lxTE5ETTBzVlhTenM1cDc0eDBzeWhMd2NRam5acnRfa18yNUVSWTMxdGdtc2tRc3JfTG42Q05NT21oY01aWWFOVXdCdmRMWFJEYkh6bGRmZlM3ZWdYZTZhdnNTZ0hhcHNrS0xXbmZiSUtjNDgtcXhIQzhNa1B4THY1TXdWbDE3YnFIU3VxNUlQbndKQ2k0dFViMkJBTkRQMW5aTGFfLUNlX3ZjWWQzNEtZTWpiUDBpRnc4bnU0WjJ6MFpEUUFCQQ?oc=5",
-      "source": "\"\"cooperativa de crédito\"\" - Google Notícias",
-      "feed_name": "Google News: cooperativa de crédito",
-      "description": "Incêndio atinge três salas de escritório em Carambeí; imagens revelam destruição - aRede &nbsp;&nbsp; aRede",
-      "pub_date": "2026-12-26T11:38:13+00:00",
-      "states": [],
-      "categories": [
-        "geral"
-      ],
-      "score": 13.4
-    },
-    {
-      "id": "4cb53eca05a2",
-      "title": "Aquário Municipal mantém programação especial de férias com visitas guiadas e estará aberto neste fim de semana - MT Agora",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWllCNUF4T0V4UXY5QURzT3dXUS1hd0JoMmxwTXBlSGJpNm1JOXl5OXc0WWxwWXRLLW9mU1VNOUR1eGM2VEFqNVZGYzBMR1Zfbm1VTmRnRjZhbjVTWnpJTVFITktCVnhTLWl4OGlQVmY0NVVobGJxaWFTSm13Z3BTQnpqeHJiblRVd01vZnV2cHRMUUVLNEdVX1pLdC1Xc2JSNlpvUG93Z0pyVjlsdkNIblRvT3hiaUdIc1p4Q3I3VzVBVDFNSEY5MXI5YUUybDNqM2NuTzJzcHFtTWlFVWlUR0oxbw?oc=5",
-      "source": "\"economia Cuiabá OR Sinop OR Rondonópolis OR Sorriso OR \"Lucas do Rio Verde\"\" - Google Notícias",
-      "feed_name": "Google News: economia Cuiabá Sinop Rondonópolis",
-      "description": "Aquário Municipal mantém programação especial de férias com visitas guiadas e estará aberto neste fim de semana &nbsp;&nbsp; MT Agora",
-      "pub_date": "2026-12-26T11:41:03+00:00",
-      "states": [],
-      "categories": [
-        "geral"
-      ],
-      "score": 13.4
+      "score": 6.9
     },
     {
       "id": "a821d483e621",
@@ -1326,7 +959,7 @@
       "categories": [
         "mercado_financeiro"
       ],
-      "score": 13.4
+      "score": 5.7
     },
     {
       "id": "8b3bd6e81b17",
@@ -1340,7 +973,7 @@
       "categories": [
         "trends_comportamento"
       ],
-      "score": 13.2
+      "score": 5.5
     },
     {
       "id": "2f8572a6e180",
@@ -1354,7 +987,7 @@
       "categories": [
         "mercado_financeiro"
       ],
-      "score": 13.0
+      "score": 5.4
     },
     {
       "id": "8d5814b0ff75",
@@ -1368,119 +1001,7 @@
       "categories": [
         "trends_comportamento"
       ],
-      "score": 12.8
-    },
-    {
-      "id": "c0ca9b2db288",
-      "title": "BBAS3: quanto renderam R$ 10 mil investidos no Banco do Brasil em janeiro de 2026? - InfoMoney",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbm5LMEVLeWZTUnlMRVJCNGJHQ1J2aWRkS01BTU5LSC0tNzd6bEtsSkpuUjZYUE9FUzBvLXdLTnhfNHZRdnhRTU1MRklsSkVPMXJsajg2aTN0dnpxb3Y5bFdQdzhLdWtUajVReWtoLTBIVjZHZWNmdWZQTjdfUFdyeXlGUndaREJ3eDVkVVF4Si1Uc3VjR3Q0NjUtWEJ3dFBFWl8zbV92cVByUTdRU0lRUUNIdTRHQ1ViSFHSAb8BQVVfeXFMTzRoLS1sYXFxclBBNHpIUVA3WUpWQThtbUJPcER0VzA0aHFFN2I0MGVQaDFKUnZteExWQlduZ0o1d0doZDhOVm9HbklDSjVZMVJKT3pEQVo5XzFiNUJXYm9lNDV4QnplVGctUE5DWFF5NG5ldWM2ejhqZk51Y3Z1Qnh4NXRHMEtDMzQ3X2RVa3ZhVzZDekgzS2lQTFZuVFRCeEVrOGd6WENteHRvN3V5WFJfaTA5WDlEdU0yYXJEMGs?oc=5",
-      "source": "\"Febraban OR inadimplência OR \"crédito bancário\"\" - Google Notícias",
-      "feed_name": "Google News: Febraban inadimplência crédito",
-      "description": "BBAS3: quanto renderam R$ 10 mil investidos no Banco do Brasil em janeiro de 2026? &nbsp;&nbsp; InfoMoney",
-      "pub_date": "2026-12-25T17:00:00+00:00",
-      "states": [],
-      "categories": [
-        "mercado_financeiro"
-      ],
-      "score": 12.6
-    },
-    {
-      "id": "e044c14f3743",
-      "title": "TJMT nega ressarcimento a cliente do Nubank após golpe do falso advogado de R$ 12,6 mil - JBNEWS",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdnR3R2taT2x5cTBWWmtyTXJQcUs0cjJDcl80OEFHS0RBLWI3RUNkd19GUktMc19JM095SWRjSmFEZkxueUF5TXNhYmRhR0wwcXhEbFlKRVhSb1huR2J5UXpIZHRJOWw3NTRIcjl4TUYtNks1cGZ3NVBlQ0hpUlFWTjdQSm02OEEzbFBsbElfMlRkZUg4eHlITGZuQWhxQzZYbDdRUjR5TkdaNGxPSUE?oc=5",
-      "source": "\"Nubank OR \"Banco Inter\" OR \"C6 Bank\"\" - Google Notícias",
-      "feed_name": "Google News: Nubank Inter C6",
-      "description": "TJMT nega ressarcimento a cliente do Nubank após golpe do falso advogado de R$ 12,6 mil &nbsp;&nbsp; JBNEWS",
-      "pub_date": "2026-12-25T16:38:47+00:00",
-      "states": [],
-      "categories": [
-        "mercado_financeiro"
-      ],
-      "score": 12.5
-    },
-    {
-      "id": "715f8f804bb4",
-      "title": "Crédito caro e consumo fraco pressionam margens das empresas em 2027 - ISTOÉ DINHEIRO",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCeXhIcjQyMnJKblFfZDlMa1ZvSGw5UGNBYko3YWZOdWotbkh0RUphdWdVY1NpX2J2NzlJeW5xQ0NTLXE5b0U5S2dQcURwXzdZQ1VmcUk0V2puZ01kV0cxOVVyZ19zU2h5OWJrcUg3QUUzMnBmNWFrLUl0dw?oc=5",
-      "source": "\"\"Banco Central\" Pix OR Selic OR crédito\" - Google Notícias",
-      "feed_name": "Google News: Banco Central Pix Selic",
-      "description": "Crédito caro e consumo fraco pressionam margens das empresas em 2027 &nbsp;&nbsp; ISTOÉ DINHEIRO",
-      "pub_date": "2026-12-25T14:32:40+00:00",
-      "states": [],
-      "categories": [
-        "mercado_financeiro"
-      ],
-      "score": 11.8
-    },
-    {
-      "id": "feffa56dd201",
-      "title": "Inadimplência cresce 12,7% no Ceará em 2026 - Portal Terra da Luz",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMm5ralRKVGZDNFJsTDlRQkJhdW9oeXFPcWpndFN3TFhQSUdZcjdxS2lRRkFXYXVkUU0tVk1CcTF3VDJ0LVdiMnpLM2xkdk5BbV84U2Z6R2diOVZrNGsxMFhiRXdRNGZIc1FUUlYxRnRyZTBoVDNXcVdnbkJhQWFVa2xxbFJISHhzcGgxQjBYNEpLZ1NpSFRZc1VsT2JHbHNGUGhF?oc=5",
-      "source": "\"Febraban OR inadimplência OR \"crédito bancário\"\" - Google Notícias",
-      "feed_name": "Google News: Febraban inadimplência crédito",
-      "description": "Inadimplência cresce 12,7% no Ceará em 2026 &nbsp;&nbsp; Portal Terra da Luz",
-      "pub_date": "2026-12-25T14:23:33+00:00",
-      "states": [],
-      "categories": [
-        "mercado_financeiro"
-      ],
-      "score": 11.8
-    },
-    {
-      "id": "87cb610814cd",
-      "title": "Deputada quer impedir que Banco Central bloquei dinheiro e pix dos brasileiros aos finais de semana independente do valor - BitNotícias",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS25yQ3A0R3dKSlAtdEVXSTR6OXY2YWNsSGpzQzVRUWQyOUctNTZzYnVqaGMwYzVyS0kyUUZzRnFPZ3Z4Q2oyRWVvM3l0VXlMNlQtdVl1RUlURVVra2tITE5YZ1ZFWXJ6Q1BSUlVUYlczSDhHZWpIanZoc21iclJSeUI1NG1GbVpJai1v?oc=5",
-      "source": "\"\"Banco Central\" Pix OR Selic OR crédito\" - Google Notícias",
-      "feed_name": "Google News: Banco Central Pix Selic",
-      "description": "Deputada quer impedir que Banco Central bloquei dinheiro e pix dos brasileiros aos finais de semana independente do valor &nbsp;&nbsp; BitNotícias",
-      "pub_date": "2026-12-25T13:00:13+00:00",
-      "states": [],
-      "categories": [
-        "mercado_financeiro"
-      ],
-      "score": 11.3
-    },
-    {
-      "id": "c70240aba19f",
-      "title": "Global Forex Awards anuncia os vencedores da América Latina: Futurionex é eleita a “Melhor Corretora Fintech da América Latina” - Arena de Notícias",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSWotT2FxeU1MT0Via2xoQzdOQXh4bEdaNVJXdjNpdTJVYWpNck9PeDFZaWJYSm9fcHFqWUN1S0pmZ29KQlVGVVdHY3ZlQ3E4Y25HMDRwdlFFR0NpM3d0SXNRSlY0REhOZnlBbV9QMUNIVjA3dXAwZXFUNnBUT2JSZThwVnB0eE5UUTNwRDNHSUQxNmQzeVhmYkotbUtyaENUQ0lpQmVJOS01ZzdtYkZkanhNQ1ZmWERrSXU2SnFfTTBnbmVkSkRmYlhPTnVqak15VzlVYXZsMnhlV1NnNkUyRmdDaEhPY190LVJLS1lqTk9iVFVxbFFSbmVjVk1HUkdpa1E?oc=5",
-      "source": "\"\"Open Finance\" OR fintech OR \"banco digital\"\" - Google Notícias",
-      "feed_name": "Google News: Open Finance fintechs",
-      "description": "Global Forex Awards anuncia os vencedores da América Latina: Futurionex é eleita a “Melhor Corretora Fintech da América Latina” &nbsp;&nbsp; Arena de Notícias",
-      "pub_date": "2026-12-25T09:36:16+00:00",
-      "states": [],
-      "categories": [
-        "mercado_financeiro"
-      ],
-      "score": 10.3
-    },
-    {
-      "id": "58146fdd199d",
-      "title": "Empresas entram em 2027 com menos demanda e crédito a 25% ao ano - TV Sim Brasil",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNXVKbThDaHB3amppMlJPYk9XTjVhYVR0LS1yYjA1TTlFRjEwUDBpcEl5WjJuSVlhR0otRllhYzVlWVd2S1dwdEJEeDNzVERRR0FPVzNBNnMwOFVyR29rb3o0Z0dTSkxIbHVHZ3o0ZENIRTVCMlhoS0w2UHBpdGF1bGNSQzFaVXVxRFZhbXl3NjhxYU1NYmJ4WFRMQ2lBQnJ6cG9nWGxERE84WWltUXc?oc=5",
-      "source": "\"\"Banco Central\" Pix OR Selic OR crédito\" - Google Notícias",
-      "feed_name": "Google News: Banco Central Pix Selic",
-      "description": "Empresas entram em 2027 com menos demanda e crédito a 25% ao ano &nbsp;&nbsp; TV Sim Brasil",
-      "pub_date": "2026-12-25T08:57:57+00:00",
-      "states": [],
-      "categories": [
-        "mercado_financeiro"
-      ],
-      "score": 10.1
-    },
-    {
-      "id": "8f94b7e60d7a",
-      "title": "Seu filho ganhou dinheiro de Natal? Veja como transformar o presente em lição de educação financeira - Valor Investe",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQRWZwTjlCeDBrTHUtZWNnOW54VjNEcVpVdzlLU244RW1pNk1Uek55bzI1ZGVab0NMb1RnTXMzeTFZc19wa0FmRDRzNklwd2twWU5VTnNSYkN2WmNaRzFJbDF5RDFvbGdVVV84dUVmMkdhX0ZacHdJaWxzbnhiQ3RVWDgtRFlMbFhYZzV5SmhLQmo1dS0tMDhwLTNqSnlfV0FWVnpXTUhvSGlzenZmNHVScDFyT20wMS1zWC1EU1ZYRFF0UE9MbkNwaTZ5aWdCRGpDUTJrNlBRbkxXbzh5NHRKX2VaMXdnTmROa0pzVldfZzhXbHFMSXVqcEZHN2ZxNmExeEk4NklB0gGUAkFVX3lxTE56eW8wckwwdGJqcnVDM1hHQThnaG5lUnU0LTRNQkg3LW5vd1JGSUJEVHBYWTI1NzFpZllfbXM0ZmhNWW5RdmUwQnJfUWY3NVlwc2g2UzVXaWN6dEFwUUVqVElpMXNlUm93OURqTEh5dTBFMkpuNzhRRmhqS3huNFB3XzRSSWJKTTd4Zng5cTczRWU4a09JMk9vNzBmVHdScEd1VFViTXZqeGQ5bXFwOGg1TE9FWGs2cXE5cnJENHdnWE5OM2xuSW5ISm9CWGkzWHlVTVlIWUhGYVZVRFlBYXpoRXBVd29rN1A0VGVNM3hlblBESTdUX0huUUkwYzdLMHEycjU4dVd4NkdsbV81bkJBaGRXWg?oc=5",
-      "source": "\"\"educação financeira\" OR \"geração z dinheiro\"\" - Google Notícias",
-      "feed_name": "Google News: educação financeira",
-      "description": "Seu filho ganhou dinheiro de Natal? Veja como transformar o presente em lição de educação financeira &nbsp;&nbsp; Valor Investe",
-      "pub_date": "2026-12-25T11:00:00+00:00",
-      "states": [],
-      "categories": [
-        "trends_comportamento"
-      ],
-      "score": 8.7
+      "score": 5.2
     },
     {
       "id": "ac0b3d01fed8",
@@ -1494,7 +1015,7 @@
       "categories": [
         "geral"
       ],
-      "score": 8.7
+      "score": 1.1
     },
     {
       "id": "b99ae2de05db",
@@ -1508,21 +1029,7 @@
       "categories": [
         "geral"
       ],
-      "score": 8.6
-    },
-    {
-      "id": "919d7be0b8a3",
-      "title": "Banco Central e FICO avaliam impacto de teto de R$ 7 mil em transferências noturnas no Pix - Brasil Inovador",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc2hFLWJhVWRaY1dVS0F2V3k2dU9tdzNIMDR0MkhIaTBuVUZOazYtSlRoWWVKeXpZVDJQNEVLMXVqZ3hzNEtKWmY2a04xQ0hRNGZ3cGFVMldxWm5EcF9vU1NDV2tEZUlCSHJQLUlRa1BMcGtkbE42NEhjNkR5QWw5czdDQldheW1BSFNSTHFIb3NlTjJiUlpURm5KYUpFY0tYZ1hCZW5JNTlZTzRBeWdqZjFvNVV3ZnFDSVVaTw?oc=5",
-      "source": "\"\"Banco Central\" Pix OR Selic OR crédito\" - Google Notícias",
-      "feed_name": "Google News: Banco Central Pix Selic",
-      "description": "Banco Central e FICO avaliam impacto de teto de R$ 7 mil em transferências noturnas no Pix &nbsp;&nbsp; Brasil Inovador",
-      "pub_date": "2026-12-25T03:50:08+00:00",
-      "states": [],
-      "categories": [
-        "mercado_financeiro"
-      ],
-      "score": 8.5
+      "score": 0.9
     },
     {
       "id": "d542406fe126",
@@ -1536,170 +1043,26 @@
       "categories": [
         "geral"
       ],
-      "score": 8.0
-    },
-    {
-      "id": "43c9b661ffee",
-      "title": "IA pressiona inflação e afeta juros, diz presidente do Banco do Japão - Brasil 247",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ1ZLR3Q3bTRwRUw1SlltS2h1anh5bFM2cDdlTnFyamJWQldNU2FWZUFGUVNPTEJhRVF0UDNOOWUtT0ZTemxQVTQtN09MbU1XY2trYVJFYS02ZC1qY1lTSmlJUjR3a1dOaXQ4dFdaRTRsbEprQng3Z1ZEUi1qWmw5WC11MlFkWW5NZ1pjZjcwblNSWXRqRzZDWVpVRFk0Xzl6M3dJVzNUOA?oc=5",
-      "source": "\"\"inteligência artificial\" banco OR fintech OR financeiro\" - Google Notícias",
-      "feed_name": "Google News: IA e bancos finanças",
-      "description": "IA pressiona inflação e afeta juros, diz presidente do Banco do Japão &nbsp;&nbsp; Brasil 247",
-      "pub_date": "2026-12-24T23:15:20+00:00",
-      "states": [],
-      "categories": [
-        "mercado_financeiro"
-      ],
-      "score": 7.0
-    },
-    {
-      "id": "77ebe3641b77",
-      "title": "Lloyds nomeia ex-HSBC Jamie Markham chefe global de banking - Let's Money",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNW1wbU1uRThhVWJrblFHdW50UmIyaU9tUzFlU283WXBQemptcUVuX2M3ZVNoSURIa2hBRDBEREhGazNFNkg4NzlyMkhISklTaklzdC1manpfR1JEX2lVS2JHbHBvbUR1VXVwTGZtS0hLUzZxU2NteXJCNER0YklQVTZENkRSUWJmTEgtZVBB?oc=5",
-      "source": "\"\"Open Finance\" OR fintech OR \"banco digital\"\" - Google Notícias",
-      "feed_name": "Google News: Open Finance fintechs",
-      "description": "Lloyds nomeia ex-HSBC Jamie Markham chefe global de banking &nbsp;&nbsp; Let's Money",
-      "pub_date": "2026-12-25T13:24:55+00:00",
-      "states": [],
-      "categories": [
-        "geral"
-      ],
-      "score": 6.5
-    },
-    {
-      "id": "5802d37b510a",
-      "title": "Febraban divulga horários dos bancos durante as festas de fim de ano - Fast Company Brasil",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQek81UkhiMWdIOHVPQlVXclU3UU5mempHeXh6WXRXM0lZSlMzcnhsZDJ1cldrQ1VVRV8wSG10bWZCSy1DbmNDV1lIc1FkS20wYWhhOF90NUk3cm1lZllqUUYzN0FUeU5OZGF1ZzlzN1I0VlRReEdPdGVHS2ZKZkl5Y2dzdnV3NlpyRTRBN0thRy13VFg5OTdxcEZIcHplRzhFRlVZQzhzOA?oc=5",
-      "source": "\"Febraban OR inadimplência OR \"crédito bancário\"\" - Google Notícias",
-      "feed_name": "Google News: Febraban inadimplência crédito",
-      "description": "Febraban divulga horários dos bancos durante as festas de fim de ano &nbsp;&nbsp; Fast Company Brasil",
-      "pub_date": "2026-12-24T17:20:57+00:00",
-      "states": [],
-      "categories": [
-        "mercado_financeiro"
-      ],
-      "score": 5.2
-    },
-    {
-      "id": "8c09fbfa3710",
-      "title": "CGTN: Do passado ao presente, o apoio ao PCC - MT Agora",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORW45MUh4eDc5cW1qNFoxX1liTmJ5endxZlZQX0taT2N0RDFZZW9xOTV0T3p5M3V1Z1E4OXRJSVpObHBBa0FrdDNoaWpBVXhtdEk4Q1lFVTdGc0J3SW1xWV9iUGpRQmNaaGt4ZEhRTDhZWFFMTEQ3Z0pEaGh0U0MwZFFKVFUtVG8?oc=5",
-      "source": "\"economia Cuiabá OR Sinop OR Rondonópolis OR Sorriso OR \"Lucas do Rio Verde\"\" - Google Notícias",
-      "feed_name": "Google News: economia Cuiabá Sinop Rondonópolis",
-      "description": "CGTN: Do passado ao presente, o apoio ao PCC &nbsp;&nbsp; MT Agora",
-      "pub_date": "2026-12-25T07:15:11+00:00",
-      "states": [],
-      "categories": [
-        "geral"
-      ],
-      "score": 4.5
-    },
-    {
-      "id": "0a2342014ca3",
-      "title": "Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC - MT Agora",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRXI3TWpOS0pXQzFxSlZSQ2xPUWVDRW11YVZYQ3lFQ0dOZUpiajh0ejFjNGctcnhkWUVnQTJYUW5Gd3ZjR3ItU2gxRGYzN1FveC1GalloZl9QZ1lEVWd0dGNjSENmTzhjbUNPNUxrckY5azNlUkRwTHE3V1RvTDBULWRjSDVoT1lpaENmZjlUXzd2RXlaVWFoa1FrMDZ0R3o3WEE?oc=5",
-      "source": "\"economia Cuiabá OR Sinop OR Rondonópolis OR Sorriso OR \"Lucas do Rio Verde\"\" - Google Notícias",
-      "feed_name": "Google News: economia Cuiabá Sinop Rondonópolis",
-      "description": "Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC &nbsp;&nbsp; MT Agora",
-      "pub_date": "2026-12-24T21:40:05+00:00",
-      "states": [],
-      "categories": [
-        "geral"
-      ],
-      "score": 1.5
-    },
-    {
-      "id": "2b2591392fcd",
-      "title": "Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos - MT Agora",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb0ZvbFVXRnJ0dTNLMEg3Z2M3dG8zSnBzQkgwbWFCcU14ZzZUc2JhZzhiUDdrMUstRC1SUVJ0YndqRGp3WHVSdkhpMzJvb1JYR0lkVVZTYlJ6cnFHck9yR2VObTdKMFB2LUxPN2hJbFhyTWVabzM0ZG5UV2FkcjJRUlp3MWJjaU5mcWcwY0Y1MnJjQ0l1T1M0aE5CeUd0QXRhRUgwMmlXSGZfYmhP?oc=5",
-      "source": "\"economia Cuiabá OR Sinop OR Rondonópolis OR Sorriso OR \"Lucas do Rio Verde\"\" - Google Notícias",
-      "feed_name": "Google News: economia Cuiabá Sinop Rondonópolis",
-      "description": "Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos &nbsp;&nbsp; MT Agora",
-      "pub_date": "2026-12-24T21:40:15+00:00",
-      "states": [],
-      "categories": [
-        "geral"
-      ],
-      "score": 1.5
-    },
-    {
-      "id": "4c06320674cc",
-      "title": "Mais 57 condenados pelos atos golpistas têm pena reduzida - MT Agora",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY3lHZ2R5Zmd4a2loQ3Y2bUU4Y00yX1VPazdRY3FLaG83cWZraEN3bGNmQmtMN1d3bFVka2JLQzhzT29CNkwyVVR1cEROc0tNT2FBT2ZMb1ctMXFPcUlYb1FZZEFmbzVNeHpuVTV1cWthenMxOXR3NzBTM2lrMGFYWGNzNDFNOXA1Vk5ZN25GTm16LWtlb1VkMlVYUQ?oc=5",
-      "source": "\"economia Cuiabá OR Sinop OR Rondonópolis OR Sorriso OR \"Lucas do Rio Verde\"\" - Google Notícias",
-      "feed_name": "Google News: economia Cuiabá Sinop Rondonópolis",
-      "description": "Mais 57 condenados pelos atos golpistas têm pena reduzida &nbsp;&nbsp; MT Agora",
-      "pub_date": "2026-12-24T21:07:05+00:00",
-      "states": [],
-      "categories": [
-        "geral"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "a846ef02251a",
-      "title": "Leão amplia ocasiões de consumo com chás gelados no verão - MT Agora",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSDV0WFFWeHlqb1EtYXhPVFIweVFvb0ZYV0tzZFdwSExiVlRuNFZjVFpvd1VWN3VqSTM0dWIwYUh2elFFS2l3V3I1d3VmMmE0T1lGWHJ3ZWU2aEhmYnotVFExUl9zQzE2TXRaS2tnMktKXzIyWTh6eUxwTi1QZndsTWNhODhoSWs2aXI0VnlKc2M1RUp6Z2F5ZktpTQ?oc=5",
-      "source": "\"economia Cuiabá OR Sinop OR Rondonópolis OR Sorriso OR \"Lucas do Rio Verde\"\" - Google Notícias",
-      "feed_name": "Google News: economia Cuiabá Sinop Rondonópolis",
-      "description": "Leão amplia ocasiões de consumo com chás gelados no verão &nbsp;&nbsp; MT Agora",
-      "pub_date": "2026-12-24T19:29:04+00:00",
-      "states": [],
-      "categories": [
-        "geral"
-      ],
-      "score": 0.9
-    },
-    {
-      "id": "42561ef5dfdc",
-      "title": "Anyma em São Paulo: como foi o show 'ÆDEN' - Billboard Brasil",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZU1RRRC1ScXFnaUVGYW9EYTJFUndsekxkWXpFcjhTeDdKdHNoaU1VTGpFOUwtSjVlTVpEMWNzSHNPWUUwQVFPcFRXUFNmUFd6VFFvTEhsRVZNWUkyaTVxWWNWTklHREU?oc=5",
-      "source": "\"Nubank OR \"Banco Inter\" OR \"C6 Bank\"\" - Google Notícias",
-      "feed_name": "Google News: Nubank Inter C6",
-      "description": "Anyma em São Paulo: como foi o show 'ÆDEN' &nbsp;&nbsp; Billboard Brasil",
-      "pub_date": "2026-12-24T19:03:55+00:00",
-      "states": [],
-      "categories": [
-        "geral"
-      ],
-      "score": 0.7
-    },
-    {
-      "id": "fbd9512e8719",
-      "title": "Ceia dividida entre famílias ganha força em São Paulo - MT Agora",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPenlOR1FCOXltTEpGTHpwb0hKd2VpdHNlRkF1WFN6MHdUTWNjRlhEbXA1eF9pejd4N1JRM3RGejU4VV9keVVnbXFBQUo4ZlNkbUY4czV3dWM4Q3FicTZSdW9XSmhCMjZhbnlkYmtnVGVnM1ZqeUNtMjJFTm8xbmhSYldZYmgzLTJQWGZJUUNHdkVweHlDS0E?oc=5",
-      "source": "\"economia Cuiabá OR Sinop OR Rondonópolis OR Sorriso OR \"Lucas do Rio Verde\"\" - Google Notícias",
-      "feed_name": "Google News: economia Cuiabá Sinop Rondonópolis",
-      "description": "Ceia dividida entre famílias ganha força em São Paulo &nbsp;&nbsp; MT Agora",
-      "pub_date": "2026-12-24T18:59:21+00:00",
-      "states": [],
-      "categories": [
-        "geral"
-      ],
-      "score": 0.7
+      "score": 0.3
     }
   ],
   "stats": {
     "by_category": {
-      "cooperativismo": 14,
-      "territorio_centro_norte": 11,
-      "geral": 62,
-      "mercado_financeiro": 25,
-      "trends_comportamento": 6,
-      "comunicacao_marketing": 2
+      "geral": 39,
+      "cooperativismo": 2,
+      "territorio_centro_norte": 2,
+      "mercado_financeiro": 19,
+      "trends_comportamento": 7
     },
     "by_state": {
-      "PA": 20,
-      "MT": 13,
-      "AP": 2,
-      "RO": 5,
+      "MT": 7,
+      "PA": 10,
+      "RO": 8,
       "RR": 2,
-      "AM": 24,
-      "GO": 1,
+      "AP": 2,
+      "AM": 18,
       "AC": 1
     },
-    "failed_feeds": [
-      "Google News: rebrand identidade visual banco"
-    ]
+    "failed_feeds": []
   }
 }
